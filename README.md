@@ -1,5 +1,5 @@
-# LifeOS Build 11.2
-**Current UI label:** Build 11.2 · **App cache revision:** 11.2.0
+# LifeOS Build 11.2.1
+**Current UI label:** Build 11.2.1 · **App cache revision:** 11.2.1
 
 [Open LifeOS](https://duhcreativez.github.io/LifeOS/)
 

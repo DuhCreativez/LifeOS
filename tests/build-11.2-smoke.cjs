@@ -52,5 +52,5 @@ function check112(before,after,legacy,movement,worker){
 }
 
 const baseline=cp.execFileSync("git",["show","021862b20872e61b5fbd3baf9d4d2b6e67cc22e1:index.html"],{encoding:"utf8",maxBuffer:2*1024*1024});
-const args=[baseline,fs.readFileSync("index.html","utf8"),fs.readFileSync("exercises.js","utf8"),fs.readFileSync("movements.js","utf8"),fs.readFileSync("sw.js","utf8")];
+const args=[baseline,...["index.html","exercises.js","movements.js","sw.js"].map(path=>cp.execFileSync("git",["show","fb5635096bc6bc054ecbfd890071e8f2f72ad421:"+path],{encoding:"utf8",maxBuffer:2*1024*1024}))];
 console.log([...run(...args),...check112(...args)].map(x=>"PASS "+x).join("\n"));

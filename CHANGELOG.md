@@ -1,6 +1,9 @@
 # LifeOS changelog
 
-Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.2 and cache 11.2.0.
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.2.1 and cache 11.2.1.
+
+## 11.2.1 — 2026-11-28
+- Refreshed Android launch icon assets and manifest. No app JavaScript, data schema, feature or in-app art changes. Device confirmation pending.
 
 ## 11.2 — 2026-11-28
 - Add 56 source-linked traditional movements and four ordered form records included in that count; total catalog 950. Discipline search, form references and inherited component restrictions; manual logging only, no clinical or generator eligibility claim.
