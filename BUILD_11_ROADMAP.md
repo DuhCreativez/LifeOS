@@ -1,8 +1,8 @@
 # Build 11 — Incremental release roadmap
-Date: 2026-11-28. Overall feature direction and simple everyday workout UX approved by owner. Owner requested small incremental releases; the sequence below is the proposed implementation order. No Build 11 code released. Application baseline: 10.4.1, commit 7c2dc6a75fd91089139b90060a70fb3300886549. Detailed requirements and source/safety strategy: BUILD_11_PLAN.md.
+Date: 2026-11-28. Overall feature direction and simple everyday workout UX approved by owner. Owner requested small incremental releases; the sequence below is the proposed implementation order. 11.1 foundation implemented; remaining stages pending. Application baseline: 10.4.1, commit 7c2dc6a75fd91089139b90060a70fb3300886549. Detailed requirements and source/safety strategy: BUILD_11_PLAN.md.
 
 ## Progress
-Planning: complete. Current next step: 11.1. All ten implementation stages below are pending. Treat version labels as strings or integer segments, not decimals (11.10 follows 11.9). Use matching cache revisions 11.1.0 through 11.10.0 for releases; documentation-only updates do not bump app version. Subpatches may be used when needed.
+Planning: complete. 11.1 implemented, model tests passed, Pages/device verification pending. Next: 11.2 after owner review. Nine stages pending. Treat version labels as strings or integer segments, not decimals (11.10 follows 11.9). Use matching cache revisions 11.1.0 through 11.10.0 for releases; documentation-only updates do not bump app version. Subpatches may be used when needed.
 
 | Release | Scope | Completion gate |
 |---|---|---|
@@ -24,3 +24,7 @@ Before starting 11.1: capture baseline flows for start/free workout, add set, sa
 
 ## Handoff
 After each stage record status (pending/in progress/implemented/deployed/device verified), exact app version/cache/commit, changes, test results and remaining blockers in AI_HANDOFF.md; update this table or add progress notes here. Do not advance automatically through all ten stages in one change. Ask owner for review at meaningful checkpoints. Specific catalog breadth, clinical review and detailed UX are unresolved; default to conservative library-only status where needed.
+
+## 11.1 checkpoint
+- 889 unchanged legacy entries, five source-linked pilot entries (894 total). Schema 1 movement metadata, stable IDs, aliases, manual logging; source and licensing reference notes in MOVEMENT_CATALOG.md. Existing curated generator unchanged. No new mandatory screens or health questions.
+- Passed model smoke tests using extracted actual code and stub DOM/storage: syntax, catalog integrity, search, custom collision, deterministic generator parity, weight/timed logging, routine edit/reuse, v2 roundtrip and legacy routine, restriction IDs, financial totals and offline asset path/version. Full browser/device tests and progress graph UI baseline still pending; no claim of clinical review. Cache 11.1.0. Next 11.2 only after review.

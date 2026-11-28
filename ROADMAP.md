@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 10.4.1 (UI label Build 10.4). Pages deployment succeeded; latest phone confirmation pending. See AI_HANDOFF.md for current state, CHANGELOG.md for history and AGENTS.md for release protocol. Build 11 overall plan approved; detailed design and implementation pending. Simplicity of everyday gym workflows is mandatory. See BUILD_11_PLAN.md.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.1 (cache 11.1.0); repository release, Pages and phone confirmation to be checked. See AI_HANDOFF.md for current state, CHANGELOG.md for history and AGENTS.md for release protocol. Build 11 overall plan approved; 11.1 foundation implemented. Simplicity of everyday gym workflows is mandatory. See BUILD_11_PLAN.md.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 | 10.3 | Released | Installed icon refresh and HD branding |
 | 10.4.0 | Superseded | Static isolated logo variants |
 | 10.4.1 | Pages deployed — device confirmation pending | Animated original-color blade illumination |
-| 11 | Overall plan approved — implementation pending | Universal movement library, expanded filters and pain-aware adaptive exercise generation; see BUILD_11_ROADMAP.md and BUILD_11_PLAN.md |
+| 11 | In progress — 11.1 implemented | Universal movement library, expanded filters and pain-aware adaptive exercise generation; see BUILD_11_ROADMAP.md and BUILD_11_PLAN.md |
 
 ## 09.3 — Health and Diary
 - Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.
@@ -123,10 +123,13 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - User clarified that the header must preserve its original individual blade colors and the animated fading effect rather than swap recolored static images. Use the same full-color HD PNG throughout, as a dimmed base and three precisely clipped image layers in an inline SVG. Animate layer opacity independently; only the active blade remains at original full brightness, while the other blades, ring and center retain their native colors at 23% opacity. Home restores all colors. Fade the previous blade out before the next brightens on direct module switches. Respect system reduced-motion settings. Preserve all other app behavior and branding; display Build 10.4, cache revision 10.4.1. Local Chromium component preview verified; device confirmation pending.
 
 ## Build 11 — Universal movement and adaptive sessions
-- Owner requested incremental implementation. [BUILD_11_ROADMAP.md](BUILD_11_ROADMAP.md) defines ten small releases, 11.1–11.10, with completion gates. Planning complete; next step 11.1, catalog foundation and baseline regression checks. No app code changed.
-- Owner requested a broad exercise bank including Baduanjin, Tai Chi, martial arts and body-based movements, integrated into filters and generated sessions with pain/physical issue awareness. See [BUILD_11_PLAN.md](BUILD_11_PLAN.md) for proposed implementation phases, source strategy and safety gates. Owner approved overall direction with the explicit condition that basic weightlifting, routine creation/use and progress tracking remain simple; advanced movement/recovery tools sit in separate sections or progressive disclosure. Planning only; no app release yet.
+- Owner requested incremental implementation. [BUILD_11_ROADMAP.md](BUILD_11_ROADMAP.md) defines ten small releases, 11.1–11.10, with completion gates. Planning complete; 11.1 foundation implemented. Next: 11.2 after owner review.
+- Owner requested a broad exercise bank including Baduanjin, Tai Chi, martial arts and body-based movements, integrated into filters and generated sessions with pain/physical issue awareness. See [BUILD_11_PLAN.md](BUILD_11_PLAN.md) for proposed implementation phases, source strategy and safety gates. Owner approved overall direction with the explicit condition that basic weightlifting, routine creation/use and progress tracking remain simple; advanced movement/recovery tools sit in separate sections or progressive disclosure. 11.1 implemented; subsequent stages pending.
 
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
 - Preserve local data, rolling budget balances, ledger history, backups and existing health records. No silent data loss or reset. Test migrations and financial regression before release. Avoid public personal data and credentials.
 - Bump app and service worker version only on actual releases; verify on repository and phone. Update roadmap status and decisions at each build. If scope changes, record the decision here rather than silently skipping a stage.
+
+### 11.1 — Movement database foundation
+- Preserve all 889 legacy entries (actual inventory corrects earlier 888 count). Add five source-linked pilot movements in movements.js, schema 1, stable IDs, source/provenance, alias search and existing manual logging. No pilot movement is eligible for generated sessions; no clinical review claimed. No new required screens, generator or financial changes. Cache 11.1.0. Model-level smoke checks passed; actual browser/phone and offline update tests pending. See MOVEMENT_CATALOG.md and BUILD_11_ROADMAP.md.

@@ -1,6 +1,11 @@
 # LifeOS changelog
 
-Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest patch uses UI label Build 10.4 and cache 10.4.1.
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.1 and cache 11.1.0.
+
+## 11.1 — 2026-11-28
+- Add separate movement catalog schema 1, five source-linked pilot entries, alias search and compatibility with existing manual timed logging.
+- All 889 legacy entries preserved, total 894 built-ins. Pilot explicitly generation-ineligible; unchanged existing generator, state schema and ordinary gym UI.
+- Add reproducible model smoke test and source notes. Model checks passed; real browser/device and offline install pending.
 
 ## 10.4.1 — 2026-11-28
 - Replaced static module logo swaps with independently animated native-color image layers; inactive artwork fades to 23%, active blade stays full brightness, home restores all colors.

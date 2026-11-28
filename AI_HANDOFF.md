@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-28. **Application release:** 10.4.1 (UI label: Build 10.4). **Schema:** 2. **Cache:** 10.4.1.
-**Application baseline commit:** `7c2dc6a75fd91089139b90060a70fb3300886549` (not necessarily the latest documentation commit).
-**Deployment:** GitHub Pages workflow for this application commit completed successfully. [Run](https://github.com/DuhCreativez/LifeOS/actions/runs/46193038732). User-device confirmation of the latest blade animation remains pending.
+**Last reconciled:** 2026-11-28. **Application release:** 11.1 (UI label: Build 11.1). **Schema:** 2. **Cache:** 11.1.0.
+**Application baseline commit:** previous verified release `7c2dc6a75fd91089139b90060a70fb3300886549`; 11.1 release commit to be recorded after publish.
+**Deployment:** 11.1 Pages deployment to be verified after release. Prior 10.4.1 Pages deployment succeeded. Device confirmation remains pending.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -48,7 +48,7 @@ Approved financial behavior:
 
 ## Health and AI
 
-Diary is a calm writing space: date, optional well-being rating, separate history and explicit text export. Routine and Food navigation removed/deferred; do not erase old records. Workout routines are within Exercise. Catalog has 888 entries per roadmap, plus user-created entries; review catalog count if changing it. Preserve stable exercise IDs, logged units, sets, draft/history and routine records. Routine generation is reviewable and respects explicit exclusions; no injury-safe guarantees. XP/levels/phases are game metrics, not medical clearance. Body map and recovery observations reflect self-reported/logged data; no diagnosis.
+Diary is a calm writing space: date, optional well-being rating, separate history and explicit text export. Routine and Food navigation removed/deferred; do not erase old records. Workout routines are within Exercise. Catalog now has 894 built-in entries (889 unchanged legacy entries plus 5 source-linked pilot movements), plus user-created entries. Preserve stable exercise IDs, logged units, sets, draft/history and routine records. Routine generation is reviewable and respects explicit exclusions; no injury-safe guarantees. XP/levels/phases are game metrics, not medical clearance. Body map and recovery observations reflect self-reported/logged data; no diagnosis.
 
 Exchange formats: lifeos-health-import-v1 and lifeos-routine-v1 for reviewed imports; lifeos-health-report-v1 for reports, not restorable backups. Validate, detect duplicates, preview and require explicit approval before append. Export TXT/CSV/JSON and browser print/PDF; diary/notes opt-in, financial data excluded from health reports. No medical document vault, FHIR compliance, or direct AI integration yet. Keep sensitive health and diary data local/private.
 
@@ -63,10 +63,13 @@ Welcome: near-black, daily planetary glyph and focus message, 3-second decorativ
 ## Status, known limitations and next steps
 
 - Repository baseline and successful Pages deployment verified; no user confirmation yet that latest 10.4.1 animation looks correct on phone/desktop. Prior component preview was reported as tested in Chromium, not an end-to-end app regression test. Device-specific launcher caching may persist.
-- No automated regression suite in this repository at snapshot. Add synthetic tests when practical; do not claim testing that was not performed.
-- Build 11 overall plan approved; simplicity of basic gym logging, routine creation/use and progress tracking is a binding requirement. Advanced recovery and readiness are separate/progressively disclosed; shared catalog/history and safety gates remain. Owner requested small releases; BUILD_11_ROADMAP.md now defines 11.1–11.10 and supersedes old five-stage execution numbering. Next: 11.1 baseline gym regression checks, additive catalog schema and small sourced pilot; verify sources and licenses. All ten stages pending. No app code changed for Build 11 yet. Food/calorie tracking, medical record security and direct AI integration remain deferred.
+- Build 11.1 model smoke tests added at tests/build-11.1-smoke.cjs. Executed extracted application logic with stub DOM/storage: syntax, ID preservation, metadata validation, search, custom collisions, deterministic generator parity, strength/timed logging, routine edit/reuse, v2 backup roundtrip and legacy routine, restriction matching, financial totals parity and offline path/version checks passed. No real browser click-through, actual offline install or device tests completed.
+- Build 11 overall plan approved; simplicity of basic gym logging, routine creation/use and progress tracking is a binding requirement. Advanced recovery and readiness are separate/progressively disclosed; shared catalog/history and safety gates remain. Owner requested small releases; BUILD_11_ROADMAP.md now defines 11.1–11.10 and supersedes old five-stage execution numbering. 11.1 foundation implemented: movements.js with schema 1 and five source-linked entries, 889 legacy IDs retained, basic alias search and existing timed logging. All pilot entries generation-ineligible and not clinically reviewed. Existing generator unchanged. Next: 11.2 after owner review and device testing; nine stages pending. Food/calorie tracking, medical record security and direct AI integration remain deferred.
 - Keep this file current after every meaningful change, release or accepted design decision. If interrupted, record status, exact file/branch/commit, unfinished steps and tests not run. See AGENTS.md for release procedure.
 
 ## New-chat continuation prompt
 
 “Continue LifeOS at https://github.com/DuhCreativez/LifeOS. Read AGENTS.md, AI_HANDOFF.md, ROADMAP.md and CHANGELOG.md from the latest main branch. Verify current code and deployment, preserve my existing data and approved design, and continue from the current build without starting over.”
+
+## 11.1 catalog checkpoint
+- New files: movements.js, MOVEMENT_CATALOG.md, tests/build-11.1-smoke.cjs. Source-linked metadata from NHS/ROH, no copied instructions/media. Current source count 894, no schema migration. Catalog is additive; existing manually logged routines remain available. No new advanced UI or adaptive selection in this stage. Clinical mapping, complete ordered forms, real device testing and full UI regression remain pending.
