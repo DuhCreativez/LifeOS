@@ -48,6 +48,12 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Medical document import/archive only after storage security design; preserve source/provenance, distinguish original records from AI interpretation. Never put personal medical, diary or financial data in public GitHub. Sharing explicitly voluntary.
 - Direct AI integration and stronger medical record security remain unresolved.
 
+## Future visual identity refresh — unscheduled
+- Redesign the LifeOS logo and app icon; explore a more distinctive cyberpunk/retro-futurist identity.
+- Review typography and try alternative font combinations for headings, numerical instrumentation and readable body text.
+- Keep neon lighting, section color identities, legibility and mobile performance. Review concepts with the user before replacing the current branding.
+- Schedule this as a separate design pass when ready; do not disrupt the approved 09.3–09.8 feature sequence.
+
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
 - Preserve local data, rolling budget balances, ledger history, backups and existing health records. No silent data loss or reset. Test migrations and financial regression before release. Avoid public personal data and credentials.
