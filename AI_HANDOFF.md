@@ -73,3 +73,10 @@ Welcome: near-black, daily planetary glyph and focus message, 3-second decorativ
 
 ## 11.1 catalog checkpoint
 - New files: movements.js, MOVEMENT_CATALOG.md, tests/build-11.1-smoke.cjs. Source-linked metadata from NHS/ROH, no copied instructions/media. Current source count 894, no schema migration. Catalog is additive; existing manually logged routines remain available. No new advanced UI or adaptive selection in this stage. Clinical mapping, complete ordered forms, real device testing and full UI regression remain pending.
+
+
+## Financial follow-up — expense tracking vs funded budgets (proposed, 2026-11-28)
+- Owner raised the distinction between spending categories (e.g. groceries, gasoline) and budgets that intentionally reserve money. Wants to record actual spending without necessarily prefunding a category.
+- Current implementation already permits recording an expense by category from Unallocated Funds and reports all-time category totals. Proposed UX: make ordinary expense entry simple (amount, category, account/date), make optional funding-source selection clear, and show actual category spending by selected period (day/week/month/custom), independently of budget targets. Keep optional budgets/reserves and recurring bill obligations distinct; a category may coexist with an optional funded envelope without double counting expenses.
+- Important open design issue: the recommendation engine currently sends surplus to the configured savings/holding destination after required and optional targets; a tracking-only expense needs accessible unallocated cash. Consider a user-configurable operating/spending cash buffer before surplus allocation; preserve manual review and required funding. Do not assume existing grocery/fuel envelopes should be deleted or funded amounts reclassified. Any conversion must explicitly dispose of remaining balances, preserve all ledger IDs/history, and be reviewed by owner.
+- Planning note only; no Financial code, balance, storage or release changes. Build 11 exercise sequence continues unless owner requests a separate financial patch.
