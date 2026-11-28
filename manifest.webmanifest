@@ -9,19 +9,19 @@
   "theme_color": "#030306",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "lifeos-cybernetic-192-v10.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "lifeos-cybernetic-512-v10.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-maskable.png",
+      "src": "lifeos-cybernetic-maskable-v10.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

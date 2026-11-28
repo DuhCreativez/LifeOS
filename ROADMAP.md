@@ -99,7 +99,13 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 
 ### Build 10.2 — installed Android welcome compatibility
 - User reports welcome animation visible in Safari but missing in the installed Android Chrome app. Exact cause not verified on device. Reduced-motion preference and resumed app sessions can explain absence; background startup can also advance a wall-clock animation before the first visible frame.
-- Count visible animation frames only, pausing while hidden and capping frame deltas to avoid skipping the visual reveal after launch delays. Retain the three-second animation and immediate entry. App Access offers Follow system settings / Always animate welcome / No animation, a reduced-motion diagnostic, and Replay welcome screen. The explicit preference is stored separately from the LifeOS database; default continues to respect accessibility settings. No automatic interruption of a resumed session. Existing features, data and colors unchanged. Installed Android validation pending.
+- Count visible animation frames only, pausing while hidden and capping frame deltas to avoid skipping the visual reveal after launch delays. Retain the three-second animation and immediate entry. App Access offers Follow system settings / Always animate welcome / No animation, a reduced-motion diagnostic, and Replay welcome screen. The explicit preference is stored separately from the LifeOS database; default continues to respect accessibility settings. No automatic interruption of a resumed session. Existing features, data and colors unchanged. User confirmed Android reduced animations was the cause of the skipped welcome; otherwise pleased with Build 10 appearance.
+
+### Build 10.3 — installed app icon refresh / final Build 10 patch
+- User approved the visual identity and requested the remaining home-screen and launch icon refresh before moving to Build 11.
+- Point manifest icons, browser icon, touch icon and in-app full-color emblem to new versioned Cybernetic PNG URLs, preserving the existing approved artwork, maskable asset, manifest URL, app ID, start URL, scope and storage keys. Keep legacy icon URLs available for old cached shells. Manifest fetch revalidates online with cached offline fallback; service worker cache is 10.3.0.
+- Chrome 144+ treats unchanged manifest icon URLs as unchanged even when bytes differ; changing URLs triggers recognition of the icon update. Significant identity changes may require user approval in Chrome's app update menu. Reference: https://developer.chrome.com/blog/improvements-to-web-app-updates
+- Code and repository icon wiring verified; Android launcher/splash refresh remains controlled by Chrome/Android and requires phone confirmation. No uninstall, storage clearing, or data migration needed for this patch.
 
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
