@@ -110,6 +110,9 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 ### Build 10.3 — high-resolution Cybernetic branding refresh
 - User requested restored high-resolution artwork throughout the app and repository. Store a 4096×4096 palette-optimized PNG master and separate existing vector tracing under assets/brand. Use optimized 768px welcome/header art, 192/512px install icons, padded maskable icon and matching violet/ice/crimson variants. Update legacy icon aliases and versioned manifest URLs; keep app identity, storage and features unchanged. Cache version 10.3.2. Full-color original restoration also retained in Drive; installed icon rendering depends on browser/OS refresh.
 
+### Build 10.4 — isolated pillar illumination
+- User reported overlapping red and violet highlights in the header emblem. Preserve the restored full-color welcome, Command Center and installed icons. For Financial illuminate only the violet blade and corresponding outer ring segment; Health only ice-blue; Goals only crimson. The central core follows the active pillar and both inactive blades remain visible in dim neutral grayscale. Preload the three PNG variants and use a matching non-interpolated header-logo glow to avoid transient mixed colors. Retain other theme transitions, app identity and all data/logic. Cache version 10.4.0.
+
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
 - Preserve local data, rolling budget balances, ledger history, backups and existing health records. No silent data loss or reset. Test migrations and financial regression before release. Avoid public personal data and credentials.
