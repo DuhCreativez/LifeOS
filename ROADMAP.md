@@ -1,14 +1,14 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.5. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.6. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
 | 09.3 | Released — phone testing pending | Diary, simplified Health navigation, animated section color transitions, global button spacing |
 | 09.4 | Released — phone testing pending | Exercise library, custom exercises, free workout logging |
 | 09.5 | Released — phone testing pending | Reusable routine builder, filtered/randomized routine generator, routine import |
-| 09.6 | Next | Individual exercise graphs, goals/missions, experience, developmental phases |
-| 09.7 | Planned | Physical profile, body measurements, muscle/body map, injuries and recovery |
+| 09.6 | Released — phone testing pending | Individual exercise graphs, goals/missions, experience, developmental phases |
+| 09.7 | Next | Physical profile, body measurements, muscle/body map, injuries and recovery |
 | 09.8 | Planned | AI-assisted structured imports, portable health reports, medical record exchange |
 
 ## 09.3 — Health and Diary
@@ -44,6 +44,8 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Proposed phases: Calibration (comfortable baseline), Foundation (controlled consistent movement), Development (reps/resistance/duration), Advancement (personal milestones), Mastery (user-defined goal achieved).
 - Research exercise-specific progression and completion criteria before implementation; no universal strength threshold. Use repeatable performance and controlled technique, adaptable to ability and restrictions. Reward consistency, skill, recovery and appropriate improvements; no incentives to train through pain or force load increases.
 - Relevant reference: ACSM 2026 resistance training guidance; older ACSM progression guidance as context. Verify precise evidence and citation before encoding recommendations.
+
+- Implementation: cumulative XP from distinct training dates (10), each strength/endurance/mobility category per date (5), comparable new logged records (5 max/day), confirmed missions (10 max/confirmation day). Level thresholds 100, 125, 150 and so on. Individual phases use 1/2/4/8 distinct training dates plus a self-confirmed mission for Mastery; these are game milestones, not clinical readiness standards. Baseline/latest/best logged graphs normalize lb/kg and mi/km/m; actual set context is retained. Mission evidence uses same exercise ID and explicit assistance, never treats blank as zero. No points for drafts or plans. Edits/deletions recalculate XP. Scoring provisional; no physical prescriptions encoded. Existing records and local schema key preserved.
 
 ## 09.7 — Physical profile and recovery
 - Optional body weight, measurements, front/back muscle/body map showing logged training and self-reported limitations (not diagnosis or measured recovery).
