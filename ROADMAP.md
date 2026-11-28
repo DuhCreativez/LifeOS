@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.8. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 10.0. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 | 09.6 | Released — phone testing pending | Individual exercise graphs, goals/missions, experience, developmental phases |
 | 09.7 | Released — phone testing pending | Physical profile, body measurements, muscle/body map, injuries and recovery |
 | 09.8 | Released — phone testing pending | AI-assisted structured imports, portable health reports, medical record exchange |
+| 10.0 | Released — phone testing pending | Cybernetic visual identity, selected circular logo, app icons, welcome portal and module accents |
 
 ## 09.3 — Health and Diary
 - Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.
@@ -62,7 +63,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 
 - Implementation: local AI & health reports hub, copyable schema prompt, JSON paste/file import with per-record validation, duplicate checks, selectable review and explicit append approval; supports completed workouts, routines, measurements, recovery observations and self-reported conditions. Imported records carry AI-assisted/user-reviewed provenance. Selective date/section reports with notes opt-in, TXT/CSV/read-only JSON and browser Print/Save as PDF. Diary text requires explicit selection and notes opt-in; financial data never included. Full backup remains separate. No network AI calls, clinical confirmation imports, medical document storage, FHIR compliance or encrypted health vault. Duplicate checks are content-based, not fuzzy or unit-equivalent. Phone testing pending.
 
-## Future visual identity refresh — unscheduled
+## 10.0 — Visual identity refresh
 - Redesign the LifeOS logo and app icon; explore a more distinctive cyberpunk/retro-futurist identity.
 - Review typography and try alternative font combinations for headings, numerical instrumentation and readable body text.
 - Keep neon lighting, section color identities, legibility and mobile performance. Review concepts with the user before replacing the current branding.
@@ -76,13 +77,13 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Review the finished effect on a phone during the future visual identity refresh.
 
 ### Build 10 palette exploration — Cybernetic selected
-- Preserve all six explored cyberpunk palettes for possible future use. Cybernetic is the selected working palette for Build 10. Pillar assignments and logo are not yet approved.
+- Preserve all six explored cyberpunk palettes for possible future use. Cybernetic is the selected working palette for Build 10. Circular logo concept 1 approved; Financial neon violet, Health ice blue (teal Diary retained), Goals crimson.
 - Previous leading candidate, retained for future exploration: **Digital Dreams** — Ultraviolet #7950FF, Neon Coral #FF507A, Mint #00FFAA. User likes all three together.
 - Strong alternatives: **Night City** — Hot Pink #FF007F, Electric Blue #008CFF, Neon Yellow #F5FF00; **Cybernetic** — Crimson #FF1744, Ice Blue #45E8FF, Neon Violet #A500FF; **Synthetic Luxury** — Royal Purple #A855F7, Turquoise #00FFD1, Solar Gold #FFBF00 (particularly the retention of purple).
 - Also retain **Reactor Core** — Electric Orange #FF6900, Plasma Blue #0066FF, Radioactive Green #39FF14; **Technomancer** — Amethyst #BF40FF, Electric Teal #00FFD5, Burning Amber #FF9500.
 - Explicit favorite individual colors: Hot Pink, Neon Yellow, Electric Blue, Neon Violet, Solar Gold, Crimson, Ice Blue, Radioactive Green, Electric Orange; all three Digital Dreams colors. Purple remains an important preference.
 - Original three-pillar proposal for comparison: Neon Magenta #E040FB, Electric Cyan #00E5FF, Acid Green #76FF03.
-- Explore mixing favorites, alternate themes, submodule accents, daily portal colors, or meaningful status/achievement accents in a later design discussion; these are possibilities, not committed assignments. Keep a coherent near-black base, strong contrast and readable text. Review the logo and pillar assignments before implementing Build 10; application stays unchanged during exploration.
+- Explore mixing favorites, alternate themes, submodule accents, daily portal colors, or meaningful status/achievement accents in a later design discussion; these are possibilities, not committed assignments. Keep a coherent near-black base, strong contrast and readable text. User approved circular logo concept 1 and requested Build 10 theme changes while preserving the existing theme.
 
 - **Selected working palette:** Cybernetic — Crimson #FF1744, Ice Blue #45E8FF, Neon Violet #A500FF. Other palettes and individual favorites remain available for future uses.
 
@@ -90,7 +91,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Maintain a recognizable LifeOS logo, wordmark, header layout, typography and overall design language across all modules. The operating system should feel unified while environments change color.
 - Command Center button/bar should inherit the active module's accent color, glow and transition animation; preserve its size, location and behavior.
 - Explore a full-spectrum logo containing the three primary pillar colors in the neutral/home environment. On entering a module, illuminate or isolate its corresponding color while retaining the same logo silhouette and LifeOS lettering. Health sub-environments can use their established teal (Diary) and cyan/blue (Exercise) variants.
-- The final logo treatment and full three-color palette remain undecided; compare a stable header against a selectively illuminated emblem during the future visual identity refresh. Do not replace the existing logo prematurely.
+- Build 10 implementation: use the approved circular three-blade artwork cropped from the selected image; adapt to raster app icons (192, 512 and maskable), full-spectrum on home/welcome and selectively illuminated variants in module headers. Preserve wordmark, positions and controls. Financial violet #A500FF, Health ice blue #45E8FF with calmer teal Diary, Goals crimson #FF1744. Color-coded dashboard rings and active navigation, Command Center inherits module accent. Near-black portal with decorative 9-second daily ring/glyph illumination; entry is available immediately after initialization, reduced motion skips animation. Body/profile/report and financial logic preserved. No custom font downloads; existing system typography with refined wordmark. Source image crop is palette-optimized for deployment. Phone and installed-icon refresh testing pending.
 
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.

@@ -1,12 +1,12 @@
 {
   "id": "./",
-  "name": "LifeOS \u2013 Personal Operating System",
+  "name": "LifeOS – Personal Operating System",
   "short_name": "LifeOS",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0d061a",
-  "theme_color": "#0d061a",
+  "background_color": "#030306",
+  "theme_color": "#030306",
   "icons": [
     {
       "src": "icon-192.png",
