@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
 **Last reconciled:** 2026-11-28. **Application release:** 11.2 (UI label: Build 11.2). **Schema:** 2. **Cache:** 11.2.0.
-**Application baseline commit:** 11.2 release commit to be recorded after publication; previous application 021862b20872e61b5fbd3baf9d4d2b6e67cc22e1.
-**Deployment:** 11.2 Pages status to be verified after commit. Device testing pending.
+**Application baseline commit:** `fb5635096bc6bc054ecbfd890071e8f2f72ad421` (11.2 application release; docs-only checkpoints may follow).
+**Deployment:** 11.2 Pages status at checkpoint: in_progress. [Exact release run](https://github.com/DuhCreativez/LifeOS/actions/runs/46198945988). Repository checks passed: all precache paths exist, legacy exercise database and manifest unchanged, correct index and cache version. Device testing pending.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
