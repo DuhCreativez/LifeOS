@@ -1,5 +1,5 @@
 // Increment version on every app release.
-const prefix='lifeos:'+self.registration.scope+':',cacheName=prefix+'08.0.0';
+const prefix='lifeos:'+self.registration.scope+':',cacheName=prefix+'09.0.0';
 const files=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(cacheName);await c.addAll(files.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==cacheName)await caches.delete(k);await self.clients.claim();})()));
