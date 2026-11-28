@@ -75,14 +75,16 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Separate decorative animation from actual loading readiness; avoid misleading progress or unnecessarily blocking entry. Respect reduced-motion settings.
 - Review the finished effect on a phone during the future visual identity refresh.
 
-### Build 10 palette exploration — preferences recorded, not final
-- Preserve all six explored cyberpunk palettes for possible future use. No final palette, pillar assignments, or logo has been approved yet.
-- Leading candidate: **Digital Dreams** — Ultraviolet #7950FF, Neon Coral #FF507A, Mint #00FFAA. User likes all three together.
+### Build 10 palette exploration — Cybernetic selected
+- Preserve all six explored cyberpunk palettes for possible future use. Cybernetic is the selected working palette for Build 10. Pillar assignments and logo are not yet approved.
+- Previous leading candidate, retained for future exploration: **Digital Dreams** — Ultraviolet #7950FF, Neon Coral #FF507A, Mint #00FFAA. User likes all three together.
 - Strong alternatives: **Night City** — Hot Pink #FF007F, Electric Blue #008CFF, Neon Yellow #F5FF00; **Cybernetic** — Crimson #FF1744, Ice Blue #45E8FF, Neon Violet #A500FF; **Synthetic Luxury** — Royal Purple #A855F7, Turquoise #00FFD1, Solar Gold #FFBF00 (particularly the retention of purple).
 - Also retain **Reactor Core** — Electric Orange #FF6900, Plasma Blue #0066FF, Radioactive Green #39FF14; **Technomancer** — Amethyst #BF40FF, Electric Teal #00FFD5, Burning Amber #FF9500.
 - Explicit favorite individual colors: Hot Pink, Neon Yellow, Electric Blue, Neon Violet, Solar Gold, Crimson, Ice Blue, Radioactive Green, Electric Orange; all three Digital Dreams colors. Purple remains an important preference.
 - Original three-pillar proposal for comparison: Neon Magenta #E040FB, Electric Cyan #00E5FF, Acid Green #76FF03.
-- Explore mixing favorites, alternate themes, submodule accents, daily portal colors, or meaningful status/achievement accents in a later design discussion; these are possibilities, not committed assignments. Keep a coherent near-black base, strong contrast and readable text. Choose and review a logo and core palette before implementing Build 10; application stays unchanged during exploration.
+- Explore mixing favorites, alternate themes, submodule accents, daily portal colors, or meaningful status/achievement accents in a later design discussion; these are possibilities, not committed assignments. Keep a coherent near-black base, strong contrast and readable text. Review the logo and pillar assignments before implementing Build 10; application stays unchanged during exploration.
+
+- **Selected working palette:** Cybernetic — Crimson #FF1744, Ice Blue #45E8FF, Neon Violet #A500FF. Other palettes and individual favorites remain available for future uses.
 
 ### Consistent identity across module transitions
 - Maintain a recognizable LifeOS logo, wordmark, header layout, typography and overall design language across all modules. The operating system should feel unified while environments change color.
