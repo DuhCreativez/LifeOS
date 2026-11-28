@@ -8,7 +8,7 @@ Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcre
 
 ## Start here in every new chat
 
-Read AGENTS.md, this file, ROADMAP.md and CHANGELOG.md, then inspect current main HEAD, relevant source and deployment status. Repository code and explicit user decisions outrank recollections of chat. The owner may have changed files since this snapshot. Do not recreate LifeOS from scratch, revert to an earlier build, or assume a pending idea was approved. Ask only for truly missing decisions. The next planned major build is 11; its scope has not yet been supplied. The owner wants to finish Build 10 and has new ideas; do not invent or implement Build 11 before hearing them.
+Read AGENTS.md, this file, ROADMAP.md and CHANGELOG.md, then inspect current main HEAD, relevant source and deployment status. Repository code and explicit user decisions outrank recollections of chat. The owner may have changed files since this snapshot. Do not recreate LifeOS from scratch, revert to an earlier build, or assume a pending idea was approved. Ask only for truly missing decisions. Build 11 direction has been supplied: expand Exercise with Baduanjin, Tai Chi, martial arts and other movement disciplines, richer filtering and pain-aware generation. Read BUILD_11_PLAN.md; detailed design remains proposed, not implemented.
 
 ## Product and architecture
 
@@ -64,7 +64,7 @@ Welcome: near-black, daily planetary glyph and focus message, 3-second decorativ
 
 - Repository baseline and successful Pages deployment verified; no user confirmation yet that latest 10.4.1 animation looks correct on phone/desktop. Prior component preview was reported as tested in Chromium, not an end-to-end app regression test. Device-specific launcher caching may persist.
 - No automated regression suite in this repository at snapshot. Add synthetic tests when practical; do not claim testing that was not performed.
-- No Build 11 scope approved. First receive owner's ideas; record explicit decisions and build plan before implementation. Food/calorie tracking, medical record security, direct AI integration and other deferred topics are not automatically Build 11.
+- Build 11 owner direction recorded in BUILD_11_PLAN.md. Next: review proposed phases with owner, then implement approved catalog foundation. No app code changed for Build 11 yet. Food/calorie tracking, medical record security and direct AI integration remain deferred.
 - Keep this file current after every meaningful change, release or accepted design decision. If interrupted, record status, exact file/branch/commit, unfinished steps and tests not run. See AGENTS.md for release procedure.
 
 ## New-chat continuation prompt

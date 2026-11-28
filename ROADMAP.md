@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 10.4.1 (UI label Build 10.4). Pages deployment succeeded; latest phone confirmation pending. See AI_HANDOFF.md for current state, CHANGELOG.md for history and AGENTS.md for release protocol. Build 11 scope awaits owner input.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 10.4.1 (UI label Build 10.4). Pages deployment succeeded; latest phone confirmation pending. See AI_HANDOFF.md for current state, CHANGELOG.md for history and AGENTS.md for release protocol. Build 11 direction received; detailed plan in BUILD_11_PLAN.md, pending owner review.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 | 10.3 | Released | Installed icon refresh and HD branding |
 | 10.4.0 | Superseded | Static isolated logo variants |
 | 10.4.1 | Pages deployed — device confirmation pending | Animated original-color blade illumination |
-| 11 | Awaiting scope | Owner has new ideas; no implementation approved yet |
+| 11 | Planning — owner direction received | Universal movement library, expanded filters and pain-aware adaptive exercise generation; see BUILD_11_PLAN.md |
 
 ## 09.3 — Health and Diary
 - Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.
@@ -121,6 +121,9 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 
 ### Build 10.4.1 — restored animated blade illumination
 - User clarified that the header must preserve its original individual blade colors and the animated fading effect rather than swap recolored static images. Use the same full-color HD PNG throughout, as a dimmed base and three precisely clipped image layers in an inline SVG. Animate layer opacity independently; only the active blade remains at original full brightness, while the other blades, ring and center retain their native colors at 23% opacity. Home restores all colors. Fade the previous blade out before the next brightens on direct module switches. Respect system reduced-motion settings. Preserve all other app behavior and branding; display Build 10.4, cache revision 10.4.1. Local Chromium component preview verified; device confirmation pending.
+
+## Build 11 — Universal movement and adaptive sessions
+- Owner requested a broad exercise bank including Baduanjin, Tai Chi, martial arts and body-based movements, integrated into filters and generated sessions with pain/physical issue awareness. See [BUILD_11_PLAN.md](BUILD_11_PLAN.md) for proposed implementation phases, source strategy and safety gates. Planning only; no app release yet.
 
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
