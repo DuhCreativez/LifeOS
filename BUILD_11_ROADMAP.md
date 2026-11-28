@@ -1,0 +1,26 @@
+# Build 11 — Incremental release roadmap
+Date: 2026-11-28. Overall feature direction and simple everyday workout UX approved by owner. Owner requested small incremental releases; the sequence below is the proposed implementation order. No Build 11 code released. Application baseline: 10.4.1, commit 7c2dc6a75fd91089139b90060a70fb3300886549. Detailed requirements and source/safety strategy: BUILD_11_PLAN.md.
+
+## Progress
+Planning: complete. Current next step: 11.1. All ten implementation stages below are pending. Treat version labels as strings or integer segments, not decimals (11.10 follows 11.9). Use matching cache revisions 11.1.0 through 11.10.0 for releases; documentation-only updates do not bump app version. Subpatches may be used when needed.
+
+| Release | Scope | Completion gate |
+|---|---|---|
+| 11.1 | Movement database foundation | Inspect and test current gym workflows; additive catalog schema, stable legacy IDs, source/provenance fields and validation, modular offline data with small sourced pilot; no new generated recommendations or mandatory screens. |
+| 11.2 | Qigong and Tai Chi | Reviewed Baduanjin eight movements and ordered form, starter Tai Chi movements/forms, other Qigong in sourced batches; search aliases and form relationships; library-only if unverified for generation. Do not claim all styles covered. |
+| 11.3 | Expanded disciplines | Reviewed batches of non-contact martial conditioning, mobility, yoga, Pilates, balance, functional and recovery-oriented movement. Record provenance/licensing and eligibility; advanced/high-risk or unreviewed items excluded from automatic recovery. Continue catalog expansion in later batches rather than block all development on exhaustive coverage. |
+| 11.4 | Exercise interface organization | Quick Start Workout, My Routines, Library, Progress, History remain easy to reach; separate advanced movement/recovery and adaptive tools; no extra mandatory screens for ordinary lifting and manual routine workflows. Exact labels/layout reviewed with owner. |
+| 11.5 | Advanced filters | Basic search remains default; expandable discipline, body region, purpose, posture, intensity, impact, equipment, movement demands and restriction filters; aliases, no-result handling, stable selections and phone layout. |
+| 11.6 | Universal recording | Relevant inputs only: sets/reps/load for weights; durations/holds/rounds/side-specific metrics where useful; ordered forms and manual routines; prevent duplicate time; preserve existing records, graphs, drafts, import/export and backup compatibility. |
+| 11.7 | Body awareness | Optional advanced readiness check with current symptoms, affected regions, laterality, provoking motions, restrictions, energy and relevant history. Stale/missing data not treated as healthy. Define and test hard safety gates and exclusions before generator integration; no diagnosis or treatment prescription. |
+| 11.8 | Adaptive generation | Replace or extend curated selection with verified eligibility and demand/restriction filters, time budget and ordered sequence logic. Strength, mixed, movement, gentle recovery modes; explain selections, review before starting; no forced candidates. Stop/refer on concerning symptoms; no automatic condition-specific therapy. No unreviewed entry or unknown safety metadata used for recovery generation. |
+| 11.9 | Response memory | Optional before/during/after and next-day symptom/effort tracking, actual time and user-reported tolerance; suggest lower priority for aggravating movements without causal/medical claims or automatic escalation. No penalty for rest. |
+| 11.10 | Integration and polish | End-to-end mobile/desktop and offline testing, old backup/routine compatibility, restriction enforcement and synthetic regression tests across gym logging, progress, catalog, generator and other pillars. Owner review and documented release checkpoint. |
+
+## One stage at a time
+For each stage: inspect current main and baseline, define small scope, implement and test synthetic fixtures, update CHANGELOG.md, AI_HANDOFF.md and roadmap, commit and check Pages deployment. Record user-device tests separately. No unfinished stage may silently replace a working feature; use inactive/hidden paths until functional. Keep advanced tooling separate from ordinary lifting; no required health questionnaire for manual logging or routine creation. Generated sessions still require appropriate safety checks. All stages use shared data/IDs/history; do not introduce redundant databases.
+
+Before starting 11.1: capture baseline flows for start/free workout, add set, save, create/edit/reuse routine, view graph/history and restore synthetic v2 backup. Inventory existing catalog entries and actual call sites; source and licensing audit comes before bulk imports. No private user health or finances in GitHub.
+
+## Handoff
+After each stage record status (pending/in progress/implemented/deployed/device verified), exact app version/cache/commit, changes, test results and remaining blockers in AI_HANDOFF.md; update this table or add progress notes here. Do not advance automatically through all ten stages in one change. Ask owner for review at meaningful checkpoints. Specific catalog breadth, clinical review and detailed UX are unresolved; default to conservative library-only status where needed.
