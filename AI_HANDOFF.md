@@ -1,0 +1,72 @@
+# LifeOS — AI handoff / current project state
+
+**Last reconciled:** 2026-11-28. **Application release:** 10.4.1 (UI label: Build 10.4). **Schema:** 2. **Cache:** 10.4.1.
+**Application baseline commit:** `7c2dc6a75fd91089139b90060a70fb3300886549` (not necessarily the latest documentation commit).
+**Deployment:** GitHub Pages workflow for this application commit completed successfully. [Run](https://github.com/DuhCreativez/LifeOS/actions/runs/46193038732). User-device confirmation of the latest blade animation remains pending.
+
+Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
+
+## Start here in every new chat
+
+Read AGENTS.md, this file, ROADMAP.md and CHANGELOG.md, then inspect current main HEAD, relevant source and deployment status. Repository code and explicit user decisions outrank recollections of chat. The owner may have changed files since this snapshot. Do not recreate LifeOS from scratch, revert to an earlier build, or assume a pending idea was approved. Ask only for truly missing decisions. The next planned major build is 11; its scope has not yet been supplied. The owner wants to finish Build 10 and has new ideas; do not invent or implement Build 11 before hearing them.
+
+## Product and architecture
+
+LifeOS is a personal, gamified operating system for tracking life, not a conventional game. Mobile-first, installable browser/PWA app, near-black retro-futurist cyberpunk instrumentation (dials, graphs, floating glass panels, tactile buttons). Works on desktop and mobile. No framework/build server required: the app's HTML, CSS and JavaScript are in index.html; exercises.js bundles the exercise catalog. GitHub Pages serves the root. The public repository holds code and nonpersonal assets only. No login, server-side personal database, automatic cloud sync, paid AI API or actual bank integration is implemented.
+
+| Area | Current capabilities |
+| --- | --- |
+| Command Center | Unified overview, Life Bank, daily targets, module progress rings and navigation |
+| Financial | Overview, Income, Expenses, Bills, Budgets, Accounts, Taxes, History, Settings |
+| Health | Diary and Exercise only; Exercise includes catalog, workout logging, history, routines, progress/missions, body profile, recovery and AI/health reports |
+| Goals | Projects, Money, Dreams, Notes, Settings; some goal screens are simple links or notes rather than comprehensive dedicated planning systems |
+
+## File map
+
+- index.html: app UI, CSS, navigation, state, migrations/validation, financial logic, diary, exercise and health exchange, welcome and header animation.
+- exercises.js and LICENSE.exercise-db.md: offline catalog and license; source images not bundled.
+- manifest.webmanifest: installation identity, icons and launch metadata. Keep id/start_url/scope at ./ unless explicitly planned.
+- sw.js: versioned offline shell; bump cache for actual app changes; precache only existing paths; keep compatibility with previous installed shells.
+- assets/brand/: optimized 4096px PNG master and separate SVG tracing; not the same artwork byte for byte.
+- lifeos-cybernetic-768-v103.png: active full-color HD welcome and header source. 192/512/maskable v103 files serve installed icons. Legacy aliases remain for old shells.
+- brand-*-v103.png and brand-*-v104.png: historical static variants, no longer used for the live header animation; retained in cache for compatibility.
+- README.md, AGENTS.md, AI_HANDOFF.md, ROADMAP.md, CHANGELOG.md: documentation and continuation system.
+
+## Data and financial invariants
+
+Primary localStorage key `LifeOS.live.v2`; legacy fallback `LifeOS.live.v1`; data version 2, upgrade() accepts versions 1 and 2. Welcome motion preference is separate: `LifeOS.welcomeMotion.v1` (system/on/off). Data lives on the current browser/origin/device; never reset or rename keys merely for a visual update. Backup and restore require explicit user action. Use synthetic fixtures, not real personal records.
+
+Core arrays: accounts, sources, budgets, categories, ledger, projects, notes, health, valuations; settings also stored. Monetary values are integer cents. IDs must be stable/unique, referenced records must exist, cash must equal unallocated funds plus all budget balances, and validated account/budget/free balances are nonnegative. totals() derives balances from ledger transactions (income, opening, expense, allocate, budgetMove, accountMove). Net worth includes cash plus asset valuations less debts; budget earmarks are not extra cash. mutate() clones, validates, commits and refreshes. Invalid/unavailable storage may fall back to an empty in-memory state; protect the original data and surface errors, never save over it silently.
+
+Approved financial behavior:
+- Multiple editable income sources, daily entries or per-job entries, central Life Bank, consolidated net worth and practical available-to-spend views.
+- All envelopes roll forward. Do not zero balances at month boundaries; recurring funding goals and bill occurrences are distinct from balances.
+- Funding recommendations protect configurable cash floor, set aside tax for self-employment, fund overdue bills, pace upcoming required targets by date/priority, fill remaining needs, then optional budgets and configured savings/holding destination. User can change and approve amounts before saving. New-income recommendation uses new money; separate Allocate Funds can use existing unallocated cash. No implied external bank transfer.
+- Bills support daily, weekly, biweekly, monthly, annual and one-time occurrences; payment history linked to due occurrence/schedule. Avoid double counting and destructive schedule changes.
+- Optional envelopes can be created, edited, paused or archived with explicit disposition of balances and preserved ledger history. Confirm actual behavior in budgetAction()/changeBudgetRules() before altering.
+- Generic fresh-state defaults are not the user's actual budget. Personal targets, balances, bill schedules and private preferences belong in local app data only.
+
+## Health and AI
+
+Diary is a calm writing space: date, optional well-being rating, separate history and explicit text export. Routine and Food navigation removed/deferred; do not erase old records. Workout routines are within Exercise. Catalog has 888 entries per roadmap, plus user-created entries; review catalog count if changing it. Preserve stable exercise IDs, logged units, sets, draft/history and routine records. Routine generation is reviewable and respects explicit exclusions; no injury-safe guarantees. XP/levels/phases are game metrics, not medical clearance. Body map and recovery observations reflect self-reported/logged data; no diagnosis.
+
+Exchange formats: lifeos-health-import-v1 and lifeos-routine-v1 for reviewed imports; lifeos-health-report-v1 for reports, not restorable backups. Validate, detect duplicates, preview and require explicit approval before append. Export TXT/CSV/JSON and browser print/PDF; diary/notes opt-in, financial data excluded from health reports. No medical document vault, FHIR compliance, or direct AI integration yet. Keep sensitive health and diary data local/private.
+
+## Approved visual identity (do not redesign without permission)
+
+Cybernetic palette: Financial neon violet #A500FF (top blade); Health ice blue #45E8FF (left blade; Diary UI uses calmer teal); Goals crimson #FF1744 (right blade). Welcome and Command Center use all three colors. Header must remain a single consistent emblem and wordmark. Command Center/back/navigation and module themes retain their animated accents.
+
+Welcome: near-black, daily planetary glyph and focus message, 3-second decorative ring reveal, large glyph glows when complete; no graph or percentage counter. Entry not blocked by decorative animation. Visible-time frame handling and system/on/off preference; Replay welcome available. User confirmed Android reduced-animation setting caused earlier missing animation.
+
+**Latest correction, 10.4.1:** Do not substitute static recolored logos. Header is inline SVG using the exact same HD image for base + three clipped blade layers. The active blade preserves its native color and full brightness; inactive parts retain native colors at 23% opacity. Fade outgoing blade before incoming brightens; home restores full color; respect reduced-motion. Core and ring are dimmed with base in module mode. Earlier 10.4 static grayscale and recolor approach was superseded by this user clarification. Current clipping geometry/CSS are in index.html. This is not an invitation to redesign the logo.
+
+## Status, known limitations and next steps
+
+- Repository baseline and successful Pages deployment verified; no user confirmation yet that latest 10.4.1 animation looks correct on phone/desktop. Prior component preview was reported as tested in Chromium, not an end-to-end app regression test. Device-specific launcher caching may persist.
+- No automated regression suite in this repository at snapshot. Add synthetic tests when practical; do not claim testing that was not performed.
+- No Build 11 scope approved. First receive owner's ideas; record explicit decisions and build plan before implementation. Food/calorie tracking, medical record security, direct AI integration and other deferred topics are not automatically Build 11.
+- Keep this file current after every meaningful change, release or accepted design decision. If interrupted, record status, exact file/branch/commit, unfinished steps and tests not run. See AGENTS.md for release procedure.
+
+## New-chat continuation prompt
+
+“Continue LifeOS at https://github.com/DuhCreativez/LifeOS. Read AGENTS.md, AI_HANDOFF.md, ROADMAP.md and CHANGELOG.md from the latest main branch. Verify current code and deployment, preserve my existing data and approved design, and continue from the current build without starting over.”

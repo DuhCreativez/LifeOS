@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 10.2. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 10.4.1 (UI label Build 10.4). Pages deployment succeeded; latest phone confirmation pending. See AI_HANDOFF.md for current state, CHANGELOG.md for history and AGENTS.md for release protocol. Build 11 scope awaits owner input.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -10,7 +10,13 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 | 09.6 | Released — phone testing pending | Individual exercise graphs, goals/missions, experience, developmental phases |
 | 09.7 | Released — phone testing pending | Physical profile, body measurements, muscle/body map, injuries and recovery |
 | 09.8 | Released — phone testing pending | AI-assisted structured imports, portable health reports, medical record exchange |
-| 10.0 | Released — phone testing pending | Cybernetic visual identity, selected circular logo, app icons, welcome portal and module accents |
+| 10.0 | Released | Cybernetic visual identity, selected circular logo, app icons, welcome portal and module accents |
+| 10.1 | Released | Three-second welcome and larger illuminated glyph |
+| 10.2 | Released — Android cause confirmed by user | Welcome motion settings and visible-frame timing |
+| 10.3 | Released | Installed icon refresh and HD branding |
+| 10.4.0 | Superseded | Static isolated logo variants |
+| 10.4.1 | Pages deployed — device confirmation pending | Animated original-color blade illumination |
+| 11 | Awaiting scope | Owner has new ideas; no implementation approved yet |
 
 ## 09.3 — Health and Diary
 - Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.

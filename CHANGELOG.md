@@ -1,0 +1,43 @@
+# LifeOS changelog
+
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest patch uses UI label Build 10.4 and cache 10.4.1.
+
+## 10.4.1 — 2026-11-28
+- Replaced static module logo swaps with independently animated native-color image layers; inactive artwork fades to 23%, active blade stays full brightness, home restores all colors.
+- Preserve welcome, app icons, data and logic. Respect reduced motion.
+- App commit `7c2dc6a`; Pages deployment succeeded. Component preview reported tested; owner device confirmation pending.
+
+## 10.4.0 — 2026-11-28 (superseded visual approach)
+- Added isolated static module artwork; dark neutral inactive blades and active glow. Owner clarified original colors and animation must be retained. Superseded by 10.4.1.
+- App commit `aa604f6`.
+
+## 10.3.2 — 2026-11-28
+- Restored HD branding throughout; optimized 4096 PNG and SVG master in repository; 768px in-app art; versioned 192/512/maskable icons, legacy aliases and offline cache.
+- App commit `4f8b3de`; Pages succeeded.
+
+## 10.3.1 / 10.3.0 — 2026-11-28
+- Updated install/launcher/favicon/touch icons and manifest revalidation; fixed stale welcome version label.
+- App commits `4ecd192`, `abab492`. Preserve installation identity and storage.
+
+## 10.2
+- Visible-frame welcome animation timing; system/always/off motion settings and replay. Owner identified Android reduced-animation setting as cause of missing reveal.
+- App commit `ee957ad`.
+
+## 10.1
+- Three-second welcome, larger illuminated daily glyph, remove graph and percentage display.
+- App commit `16d959e`.
+
+## 10.0
+- Cybernetic identity, circular emblem, module accents, welcome and app icons. Rolling envelope funding and recurring bills are present in current code; consult repository history for individual financial changes.
+- App commit `b1762a5`.
+
+## 09.8 through 09.3
+- 09.8: reviewed AI health imports and portable reports.
+- 09.7: body profile, measurements, region map and recovery restrictions.
+- 09.6: exercise history graphs, XP, milestones and missions.
+- 09.5: routine builder, generator and import; search refinements.
+- 09.4: exercise library and free workout logging.
+- 09.3: Diary, simplified Health navigation and theme/spacing updates.
+
+## Documentation checkpoint — 2026-11-28
+- Added AGENTS.md and AI_HANDOFF.md, consolidated release history, corrected stale roadmap status and linked handoff in README. No application code, cache, schema or asset changes.
