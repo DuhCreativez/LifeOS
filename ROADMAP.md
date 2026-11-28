@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 10.1. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 10.2. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -96,6 +96,10 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 ### Build 10.1 — welcome refinement
 - User approved Build 10 appearance; requested a shorter welcome, removal of the decorative graph and a much larger daily magical/planetary glyph that glows at completion.
 - Shortened decorative ring illumination from 9 to 3 seconds; removed portal graph and numeric percentage, enlarged central glyph, added gentle completion ignition. Entry remains available immediately; reduced motion skips animation. Daily symbols, colors, focus messages, logo, module themes, data and dashboard graphs are unchanged. Phone testing pending.
+
+### Build 10.2 — installed Android welcome compatibility
+- User reports welcome animation visible in Safari but missing in the installed Android Chrome app. Exact cause not verified on device. Reduced-motion preference and resumed app sessions can explain absence; background startup can also advance a wall-clock animation before the first visible frame.
+- Count visible animation frames only, pausing while hidden and capping frame deltas to avoid skipping the visual reveal after launch delays. Retain the three-second animation and immediate entry. App Access offers Follow system settings / Always animate welcome / No animation, a reduced-motion diagnostic, and Replay welcome screen. The explicit preference is stored separately from the LifeOS database; default continues to respect accessibility settings. No automatic interruption of a resumed session. Existing features, data and colors unchanged. Installed Android validation pending.
 
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
