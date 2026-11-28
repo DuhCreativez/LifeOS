@@ -1,0 +1,54 @@
+# LifeOS — Development Roadmap
+
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.2. No Health redesign has been released yet.
+
+| Build | Status | Scope |
+| --- | --- | --- |
+| 09.3 | Next | Diary, simplified Health navigation, animated section color transitions, global button spacing |
+| 09.4 | Planned | Exercise library, custom exercises, free workout logging |
+| 09.5 | Planned | Reusable routine builder, filtered/randomized routine generator, routine import |
+| 09.6 | Planned | Individual exercise graphs, goals/missions, experience, developmental phases |
+| 09.7 | Planned | Physical profile, body measurements, muscle/body map, injuries and recovery |
+| 09.8 | Planned | AI-assisted structured imports, portable health reports, medical record exchange |
+
+## 09.3 — Health and Diary
+- Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.
+- Rename Work to Diary. Simple open writing space, automatic editable date, optional well-being rating, save entry. No job/activity/minutes fields. Keep previous entries out of the writing screen; separate history and export views.
+- Explain purpose: a personal space to reflect, release stress, record experiences and voluntarily share selected entries with an AI for reflection and well-being support, not professional diagnosis.
+- Export individual entries, date ranges, or all as readable text; no automatic sharing.
+- Preserve fixed backdrop, floating glass panels, tactile controls and neon cyberpunk identity. Financial violet/pink, Diary teal/emerald, Exercise electric blue/cyan. Smooth ~0.5 s color and panel transitions, subtle circuitry/grid texture; respect reduced-motion preferences. Diary remains calm and spacious.
+- Consistent 8–12 px individual button gaps, 12–16 px between groups, room for glow and shadows.
+
+## 09.4 — Exercise foundation
+- Review public-domain Free Exercise DB (https://github.com/yuhonas/free-exercise-db), verify data and image licensing before bundling; target extensive searchable archive, with strength, cardio, mobility, flexibility and bodyweight categories.
+- Exercise search/filter by muscle group, equipment, activity type. Support user-created exercises.
+- Free workout: choose and log exercises as you train. Support appropriate measurements: sets, reps, resistance/weight and units, duration, distance, assistance, perceived difficulty, notes. Retain prior records and units.
+- History separate from active logging; stable exercise IDs, migration and backup validation.
+
+## 09.5 — Routines
+- Users create, name, edit, reuse their own workout routines.
+- Generator can create focused or randomized routines, filtered by muscle group, equipment, experience, time, objective and recorded limitations as those become available. Allow preview and editing, not arbitrary unsafe exercise combinations.
+- Support reviewable routine imports; structured exchange expanded in 09.8.
+
+## 09.6 — Progress and gamification
+- Individual exercise profiles, progress graphs, personal records, user-defined goals and missions.
+- Three tracks: overall experience, per-exercise mastery, personal missions.
+- Proposed phases: Calibration (comfortable baseline), Foundation (controlled consistent movement), Development (reps/resistance/duration), Advancement (personal milestones), Mastery (user-defined goal achieved).
+- Research exercise-specific progression and completion criteria before implementation; no universal strength threshold. Use repeatable performance and controlled technique, adaptable to ability and restrictions. Reward consistency, skill, recovery and appropriate improvements; no incentives to train through pain or force load increases.
+- Relevant reference: ACSM 2026 resistance training guidance; older ACSM progression guidance as context. Verify precise evidence and citation before encoding recommendations.
+
+## 09.7 — Physical profile and recovery
+- Optional body weight, measurements, front/back muscle/body map showing logged training and self-reported limitations (not diagnosis or measured recovery).
+- Record injury/condition history, discomfort, affected body regions, restrictions, recovery notes. Make generator respect explicit restrictions, with user review.
+- Distinguish user-reported from clinician-confirmed information.
+
+## 09.8 — AI and portable records
+- No paid AI API required initially: copyable standardized prompt, versioned structured exchange format, paste or file import, validation, duplicate detection, preview and approval before committing. Support workouts, routines, health observations and profile records.
+- Readable TXT/Markdown for AI, CSV for analysis, PDF reports for doctors/trainers, JSON for structured exchange/backups. Investigate HL7 FHIR (https://hl7.org/fhir/) as future interoperability, not promised compliance.
+- Medical document import/archive only after storage security design; preserve source/provenance, distinguish original records from AI interpretation. Never put personal medical, diary or financial data in public GitHub. Sharing explicitly voluntary.
+- Direct AI integration and stronger medical record security remain unresolved.
+
+## Release discipline
+- Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
+- Preserve local data, rolling budget balances, ledger history, backups and existing health records. No silent data loss or reset. Test migrations and financial regression before release. Avoid public personal data and credentials.
+- Bump app and service worker version only on actual releases; verify on repository and phone. Update roadmap status and decisions at each build. If scope changes, record the decision here rather than silently skipping a stage.
