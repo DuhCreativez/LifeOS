@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 10.0. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 10.1. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -92,6 +92,10 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Command Center button/bar should inherit the active module's accent color, glow and transition animation; preserve its size, location and behavior.
 - Explore a full-spectrum logo containing the three primary pillar colors in the neutral/home environment. On entering a module, illuminate or isolate its corresponding color while retaining the same logo silhouette and LifeOS lettering. Health sub-environments can use their established teal (Diary) and cyan/blue (Exercise) variants.
 - Build 10 implementation: use the approved circular three-blade artwork cropped from the selected image; adapt to raster app icons (192, 512 and maskable), full-spectrum on home/welcome and selectively illuminated variants in module headers. Preserve wordmark, positions and controls. Financial violet #A500FF, Health ice blue #45E8FF with calmer teal Diary, Goals crimson #FF1744. Color-coded dashboard rings and active navigation, Command Center inherits module accent. Near-black portal with decorative 9-second daily ring/glyph illumination; entry is available immediately after initialization, reduced motion skips animation. Body/profile/report and financial logic preserved. No custom font downloads; existing system typography with refined wordmark. Source image crop is palette-optimized for deployment. Phone and installed-icon refresh testing pending.
+
+### Build 10.1 — welcome refinement
+- User approved Build 10 appearance; requested a shorter welcome, removal of the decorative graph and a much larger daily magical/planetary glyph that glows at completion.
+- Shortened decorative ring illumination from 9 to 3 seconds; removed portal graph and numeric percentage, enlarged central glyph, added gentle completion ignition. Entry remains available immediately; reduced motion skips animation. Daily symbols, colors, focus messages, logo, module themes, data and dashboard graphs are unchanged. Phone testing pending.
 
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
