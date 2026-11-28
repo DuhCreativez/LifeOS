@@ -1,6 +1,12 @@
 # LifeOS changelog
 
-Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.1 and cache 11.1.0.
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.2 and cache 11.2.0.
+
+## 11.2 — 2026-11-28
+- Add 56 source-linked traditional movements and four ordered form records included in that count; total catalog 950. Discipline search, form references and inherited component restrictions; manual logging only, no clinical or generator eligibility claim.
+- Expense recording defaults to unallocated funds, optional reserved funds/tax details expandable; actual spending analytics by period and category, existing allocation policy unchanged.
+- Night City semantic alert colors and toast severity, inline and PWA notices; Cybernetic pillar identity unchanged.
+- 24 grouped model tests passed; device/browser/PWA testing pending. No storage schema or financial balance changes. See BUILD_11_ROADMAP.md and MOVEMENT_CATALOG.md.
 
 ## 11.1 — 2026-11-28
 - Add separate movement catalog schema 1, five source-linked pilot entries, alias search and compatibility with existing manual timed logging.

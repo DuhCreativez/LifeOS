@@ -1,5 +1,5 @@
-# LifeOS Build 11.1
-**Current UI label:** Build 11.1 · **App cache revision:** 11.1.0
+# LifeOS Build 11.2
+**Current UI label:** Build 11.2 · **App cache revision:** 11.2.0
 
 [Open LifeOS](https://duhcreativez.github.io/LifeOS/)
 
@@ -12,4 +12,4 @@ Publish these files at the root of a dedicated GitHub Pages repository. Never up
 
 Exercise catalog: https://github.com/yuhonas/free-exercise-db (Unlicense). See LICENSE.exercise-db.md. Metadata bundled locally; no source images included.
 
-Movement catalog foundation: [MOVEMENT_CATALOG.md](MOVEMENT_CATALOG.md). Build 11 stages: [BUILD_11_ROADMAP.md](BUILD_11_ROADMAP.md). Model smoke tests: `node tests/build-11.1-smoke.cjs` with baseline history available.
+Movement catalog foundation: [MOVEMENT_CATALOG.md](MOVEMENT_CATALOG.md). Build 11 stages: [BUILD_11_ROADMAP.md](BUILD_11_ROADMAP.md). Model smoke tests: `node tests/build-11.2-smoke.cjs` with baseline history available.

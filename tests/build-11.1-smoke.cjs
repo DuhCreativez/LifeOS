@@ -28,4 +28,4 @@ function run(before,after,legacy,movement,worker){
  return ["syntax","legacy data/IDs","pilot validation","search/aliases","custom IDs","generator parity","strength logging","routine edit/reuse","timed logging","backup roundtrip and legacy routine","restriction ID","financial parity","offline asset"];
 }
 const baseline=cp.execFileSync("git",["show","7c2dc6a75fd91089139b90060a70fb3300886549:index.html"],{encoding:"utf8",maxBuffer:2*1024*1024});
-console.log(run(baseline,fs.readFileSync("index.html","utf8"),fs.readFileSync("exercises.js","utf8"),fs.readFileSync("movements.js","utf8"),fs.readFileSync("sw.js","utf8")).join("\nPASS "));
+console.log(run(baseline,...["index.html","exercises.js","movements.js","sw.js"].map(path=>cp.execFileSync("git",["show","021862b20872e61b5fbd3baf9d4d2b6e67cc22e1:"+path],{encoding:"utf8",maxBuffer:2*1024*1024}))).join("\nPASS "));
