@@ -1,5 +1,5 @@
 // Increment version on every app release.
-const prefix='lifeos:'+self.registration.scope+':',cacheName=prefix+'10.3.0';
+const prefix='lifeos:'+self.registration.scope+':',cacheName=prefix+'10.3.1';
 const files=['./','./index.html','./exercises.js','./manifest.webmanifest','./icon-192.png','./lifeos-cybernetic-192-v10.png','./icon-512.png','./lifeos-cybernetic-512-v10.png','./icon-maskable.png','./lifeos-cybernetic-maskable-v10.png','./brand-violet.png','./brand-ice.png','./brand-crimson.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(cacheName);await c.addAll(files.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==cacheName)await caches.delete(k);await self.clients.claim();})()));
