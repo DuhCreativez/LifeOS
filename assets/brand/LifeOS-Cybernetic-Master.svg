@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4096" height="4096" viewBox="0 0 512 512">
+<defs>
+  <radialGradient id="bg"><stop stop-color="#100819"/><stop offset=".75" stop-color="#04050b"/><stop offset="1" stop-color="#020205"/></radialGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ff3ada"/><stop offset=".45" stop-color="#b31aff"/><stop offset="1" stop-color="#67108f"/></linearGradient>
+  <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#47f4ff"/><stop offset=".55" stop-color="#00cce9"/><stop offset="1" stop-color="#0873ae"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff4a9f"/><stop offset=".6" stop-color="#ff1255"/><stop offset="1" stop-color="#a2003e"/></linearGradient>
+  <radialGradient id="core" cx=".48" cy=".72" r=".85"><stop stop-color="#ff32b0"/><stop offset=".45" stop-color="#ac16d4"/><stop offset="1" stop-color="#163f78"/></radialGradient>
+  <linearGradient id="coreRing" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#16ecff"/><stop offset=".46" stop-color="#37bce9"/><stop offset=".75" stop-color="#d434ff"/><stop offset="1" stop-color="#ff3f9f"/></linearGradient>
+  <filter id="halo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5.5"/></filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.1"/></filter>
+  <path id="p" d="M147 198 C161 142 199 102 246 95 C303 83 345 113 362 159 C376 197 377 257 357 310 C352 255 322 211 275 181 C228 151 183 158 147 198 Z"/>
+  <path id="c" d="M270 195 C215 180 165 193 126 224 C80 260 70 306 92 351 C116 399 177 429 242 426 C197 403 172 369 172 322 C172 270 213 221 270 195 Z"/>
+  <path id="r" d="M390 209 C431 246 456 289 453 326 C451 377 415 410 366 428 C304 451 242 426 187 351 C237 376 286 378 333 349 C378 320 399 272 390 209 Z"/>
+  <g id="rings" fill="none" stroke-linecap="round"><path d="M134 112 A207 207 0 0 1 406 113" stroke="#dc2bff"/><path d="M81 170 A207 207 0 0 0 104 421" stroke="#17d9ff"/><path d="M463 176 A207 207 0 0 1 416 426" stroke="#ff155b"/><path d="M155 448 A207 207 0 0 0 296 477" stroke="#16e1ff"/><path d="M301 476 A207 207 0 0 0 374 449" stroke="#ef28a7"/></g>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<use xlink:href="#rings" stroke-width="11" opacity=".62" filter="url(#halo)"/><use xlink:href="#rings" stroke-width="4" opacity=".9"/><use xlink:href="#rings" stroke-width="1.1" opacity=".8"/>
+<g opacity=".35" filter="url(#halo)"><use xlink:href="#p" fill="#b929ff"/><use xlink:href="#c" fill="#08dfff"/><use xlink:href="#r" fill="#ff145c"/></g>
+<use xlink:href="#p" fill="url(#violet)" stroke="#e92dff" stroke-width="1.1"/><use xlink:href="#c" fill="url(#ice)" stroke="#21e4ff" stroke-width="1.1"/><use xlink:href="#r" fill="url(#red)" stroke="#ff2874" stroke-width="1.1"/>
+<path d="M204 133 Q244 98 281 111 L324 143 332 179 288 166 247 141 218 154 Z" fill="#49096a" opacity=".5"/><path d="M279 111 Q322 123 344 157" fill="none" stroke="#fa74ff" stroke-width="1.5" opacity=".55"/>
+<path d="M112 296 L154 263 169 267 150 292 150 320 127 332 110 321 Z" fill="#054770" opacity=".7"/><path d="M104 297 L110 321 109 339 M151 263 L174 252" fill="none" stroke="#a0faff" stroke-width="1.5" opacity=".55"/>
+<path d="M236 378 Q285 400 333 382 L392 352 431 350 411 379 371 401 320 414 277 407 Z" fill="#7d0036" opacity=".6"/><path d="M258 393 Q311 416 366 394 L402 375" fill="none" stroke="#ff689b" stroke-width="1.5" opacity=".5"/>
+<circle cx="268" cy="277" r="46" fill="#b521ff" opacity=".55" filter="url(#halo)"/><circle cx="268" cy="277" r="43" fill="url(#core)" stroke="url(#coreRing)" stroke-width="5"/><circle cx="268" cy="277" r="37.5" fill="none" stroke="#80e8ff" stroke-width="1.3" opacity=".65"/>
+<path d="M237 291 Q251 273 267 285 T294 288 Q290 304 275 311 Q253 312 237 291 Z" fill="#ff3fb9" opacity=".8"/><path d="M260 306 Q267 296 273 296 Q279 297 286 302 Q278 310 269 311 Z" fill="#37e6f8"/>
+</svg>
