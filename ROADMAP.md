@@ -1,11 +1,11 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.2. No Health redesign has been released yet.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.3. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
-| 09.3 | Next | Diary, simplified Health navigation, animated section color transitions, global button spacing |
-| 09.4 | Planned | Exercise library, custom exercises, free workout logging |
+| 09.3 | Released — phone testing pending | Diary, simplified Health navigation, animated section color transitions, global button spacing |
+| 09.4 | Next | Exercise library, custom exercises, free workout logging |
 | 09.5 | Planned | Reusable routine builder, filtered/randomized routine generator, routine import |
 | 09.6 | Planned | Individual exercise graphs, goals/missions, experience, developmental phases |
 | 09.7 | Planned | Physical profile, body measurements, muscle/body map, injuries and recovery |
