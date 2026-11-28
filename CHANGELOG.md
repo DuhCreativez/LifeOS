@@ -1,6 +1,9 @@
 # LifeOS changelog
 
-Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.2.1 and cache 11.2.1.
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.3 and cache 11.3.0.
+
+## 11.3 — 2026-11-28
+- Add 58 source-linked exercises across eight disciplines; 1,008 built-ins, all 950 prior entries identical. Existing manual logging and filters; no generator expansion or clinical clearance. 32 grouped model regression checks passed. No app script, manifest or local data changes; device testing pending.
 
 ## 11.2.1 — 2026-11-28
 - Refreshed Android launch icon assets and manifest. No app JavaScript, data schema, feature or in-app art changes. Device confirmation pending.

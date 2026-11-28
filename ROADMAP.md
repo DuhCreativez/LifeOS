@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.2.1 (cache 11.2.1); Pages and device verification pending. See AI_HANDOFF.md for current state, CHANGELOG.md for history and AGENTS.md for release protocol. Build 11 overall plan approved; 11.1 and 11.2 implemented. Simplicity of everyday gym workflows is mandatory. See BUILD_11_PLAN.md.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.3 (cache 11.3.0); Pages and device verification pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 | 10.3 | Released | Installed icon refresh and HD branding |
 | 10.4.0 | Superseded | Static isolated logo variants |
 | 10.4.1 | Pages deployed — device confirmation pending | Animated original-color blade illumination |
-| 11 | In progress — 11.2 implemented | Universal movement library, expanded filters and pain-aware adaptive exercise generation; see BUILD_11_ROADMAP.md and BUILD_11_PLAN.md |
+| 11 | In progress — 11.3 implemented | Universal movement library, expanded filters and pain-aware adaptive exercise generation; see BUILD_11_ROADMAP.md and BUILD_11_PLAN.md |
 
 ## 09.3 — Health and Diary
 - Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.
@@ -151,3 +151,9 @@ Owner requests error and warning messages use the saved Night City palette, with
 
 ## 11.2.1 — Android launch icon optimization (2026-11-28)
 Owner confirmed pixelation occurs on native Android splash before custom welcome. Icon-only patch: regenerated from existing full-color HD master; new versioned 192/512/1024 standard PNGs and 512/1024 maskable PNGs, archived 2048 JPG working master. Existing manifest identity, old asset paths, in-app artwork, application JavaScript and data schema 2 preserved. Manifest icon URLs, favicon/touch references and offline cache updated to 11.2.1. Image dimension/integrity and script identity checks passed in preparation; native Android splash and installed-package refresh remain unverified. Chrome may update its installed icon independently of the web shell. Do not uninstall or clear storage; export full JSON backup before any potentially destructive action. Next main stage remains 11.3.
+
+## 11.3 — Expanded disciplines (2026-11-28)
+- Owner elected to defer the unresolved native Android splash issue and continue the exercise roadmap. Preserve the 11.2.1 icon assets and manifest; no further icon work this release.
+- 58 new records; 1,008 built-in entries total (950 previous records unchanged). Martial arts 9 (Goju Ryu stances and non-contact boxing footwork/shadowboxing), Yoga 12, Pilates 10, Functional movement 8, Balance 3, Mobility 5, Physiotherapy 9, Recovery 2. This is an initial reviewed source-linked batch, not exhaustive coverage or a clinical review. No contact/sparring, prescribed doses or copied instruction/media. Unknown demands remain unassessed; every new record generatorEligible:false and clinicalReview:not-reviewed. Physiotherapy entries identify clinician-directed use; Pilates intermediate; unfamiliar martial movements instructor-guided. Details in MOVEMENT_CATALOG.md.
+- Existing discipline filter, aliases, source detail, manual strength/cardio/timed logging and routines use the shared catalog. No new required screens or automatic recommendations. New logging uses existing category-derived modes; more precise metrics and timed routines remain 11.6. No diagnosis or injury-specific exercise advice.
+- 32 grouped model checks executed using actual extracted app scripts and stub DOM/storage; all passed. Catalog integrity, 950 prior entries identical, eight group counts, aliases, generator parity, manual mixed routines and logging, backup roundtrip, forms/restrictions, financial balances and spending, alerts, script identity and service-worker syntax/cache. Reproducible tests/build-11.3-smoke.cjs. Browser click-through, offline install and Android device validation not performed. App scripts unchanged, database schema 2, cache 11.3.0; manifest and icons retained. Next 11.4 after owner review.
