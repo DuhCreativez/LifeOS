@@ -113,6 +113,9 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 ### Build 10.4 — isolated pillar illumination
 - User reported overlapping red and violet highlights in the header emblem. Preserve the restored full-color welcome, Command Center and installed icons. For Financial illuminate only the violet blade and corresponding outer ring segment; Health only ice-blue; Goals only crimson. The central core follows the active pillar and both inactive blades remain visible in dim neutral grayscale. Preload the three PNG variants and use a matching non-interpolated header-logo glow to avoid transient mixed colors. Retain other theme transitions, app identity and all data/logic. Cache version 10.4.0.
 
+### Build 10.4.1 — restored animated blade illumination
+- User clarified that the header must preserve its original individual blade colors and the animated fading effect rather than swap recolored static images. Use the same full-color HD PNG throughout, as a dimmed base and three precisely clipped image layers in an inline SVG. Animate layer opacity independently; only the active blade remains at original full brightness, while the other blades, ring and center retain their native colors at 23% opacity. Home restores all colors. Fade the previous blade out before the next brightens on direct module switches. Respect system reduced-motion settings. Preserve all other app behavior and branding; display Build 10.4, cache revision 10.4.1. Local Chromium component preview verified; device confirmation pending.
+
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
 - Preserve local data, rolling budget balances, ledger history, backups and existing health records. No silent data loss or reset. Test migrations and financial regression before release. Avoid public personal data and credentials.
