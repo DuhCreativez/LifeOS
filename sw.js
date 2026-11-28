@@ -1,6 +1,6 @@
 // Increment version on every app release.
-const prefix='lifeos:'+self.registration.scope+':',cacheName=prefix+'09.3.0';
-const files=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable.png'];
+const prefix='lifeos:'+self.registration.scope+':',cacheName=prefix+'09.4.0';
+const files=['./','./index.html','./exercises.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(cacheName);await c.addAll(files.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==cacheName)await caches.delete(k);await self.clients.claim();})()));
 self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')self.skipWaiting()});

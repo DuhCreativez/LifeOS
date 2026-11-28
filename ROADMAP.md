@@ -1,12 +1,12 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.3. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.4. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
 | 09.3 | Released — phone testing pending | Diary, simplified Health navigation, animated section color transitions, global button spacing |
-| 09.4 | Next | Exercise library, custom exercises, free workout logging |
-| 09.5 | Planned | Reusable routine builder, filtered/randomized routine generator, routine import |
+| 09.4 | Released — phone testing pending | Exercise library, custom exercises, free workout logging |
+| 09.5 | Next | Reusable routine builder, filtered/randomized routine generator, routine import |
 | 09.6 | Planned | Individual exercise graphs, goals/missions, experience, developmental phases |
 | 09.7 | Planned | Physical profile, body measurements, muscle/body map, injuries and recovery |
 | 09.8 | Planned | AI-assisted structured imports, portable health reports, medical record exchange |
@@ -24,6 +24,9 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Exercise search/filter by muscle group, equipment, activity type. Support user-created exercises.
 - Free workout: choose and log exercises as you train. Support appropriate measurements: sets, reps, resistance/weight and units, duration, distance, assistance, perceived difficulty, notes. Retain prior records and units.
 - History separate from active logging; stable exercise IDs, migration and backup validation.
+
+- Implementation: 888 offline catalog entries (876 source entries and 12 LifeOS additions), custom entries, persistent draft, per-set measurements, unit conversion, editable workout history. Existing records retained. Source images and instructions deferred; source text license retained in LICENSE.exercise-db.md.
+- Follow-up design corrections included: centered Diary date, darker Health backgrounds, brighter neon borders, active navigation accents. Future logo and welcome refresh remain separate.
 
 ## 09.5 — Routines
 - Users create, name, edit, reuse their own workout routines.
