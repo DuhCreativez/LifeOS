@@ -107,6 +107,9 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Chrome 144+ treats unchanged manifest icon URLs as unchanged even when bytes differ; changing URLs triggers recognition of the icon update. Significant identity changes may require user approval in Chrome's app update menu. Reference: https://developer.chrome.com/blog/improvements-to-web-app-updates
 - Code and repository icon wiring verified; Android launcher/splash refresh remains controlled by Chrome/Android and requires phone confirmation. No uninstall, storage clearing, or data migration needed for this patch.
 
+### Build 10.3 — high-resolution Cybernetic branding refresh
+- User requested restored high-resolution artwork throughout the app and repository. Store a 4096×4096 palette-optimized PNG master and separate existing vector tracing under assets/brand. Use optimized 768px welcome/header art, 192/512px install icons, padded maskable icon and matching violet/ice/crimson variants. Update legacy icon aliases and versioned manifest URLs; keep app identity, storage and features unchanged. Cache version 10.3.2. Full-color original restoration also retained in Drive; installed icon rendering depends on browser/OS refresh.
+
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
 - Preserve local data, rolling budget balances, ledger history, backups and existing health records. No silent data loss or reset. Test migrations and financial regression before release. Avoid public personal data and credentials.
