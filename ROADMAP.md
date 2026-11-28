@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.7. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.8. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 | 09.5 | Released — phone testing pending | Reusable routine builder, filtered/randomized routine generator, routine import |
 | 09.6 | Released — phone testing pending | Individual exercise graphs, goals/missions, experience, developmental phases |
 | 09.7 | Released — phone testing pending | Physical profile, body measurements, muscle/body map, injuries and recovery |
-| 09.8 | Next | AI-assisted structured imports, portable health reports, medical record exchange |
+| 09.8 | Released — phone testing pending | AI-assisted structured imports, portable health reports, medical record exchange |
 
 ## 09.3 — Health and Diary
 - Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.
@@ -59,6 +59,8 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Readable TXT/Markdown for AI, CSV for analysis, PDF reports for doctors/trainers, JSON for structured exchange/backups. Investigate HL7 FHIR (https://hl7.org/fhir/) as future interoperability, not promised compliance.
 - Medical document import/archive only after storage security design; preserve source/provenance, distinguish original records from AI interpretation. Never put personal medical, diary or financial data in public GitHub. Sharing explicitly voluntary.
 - Direct AI integration and stronger medical record security remain unresolved.
+
+- Implementation: local AI & health reports hub, copyable schema prompt, JSON paste/file import with per-record validation, duplicate checks, selectable review and explicit append approval; supports completed workouts, routines, measurements, recovery observations and self-reported conditions. Imported records carry AI-assisted/user-reviewed provenance. Selective date/section reports with notes opt-in, TXT/CSV/read-only JSON and browser Print/Save as PDF. Diary text requires explicit selection and notes opt-in; financial data never included. Full backup remains separate. No network AI calls, clinical confirmation imports, medical document storage, FHIR compliance or encrypted health vault. Duplicate checks are content-based, not fuzzy or unit-equivalent. Phone testing pending.
 
 ## Future visual identity refresh — unscheduled
 - Redesign the LifeOS logo and app icon; explore a more distinctive cyberpunk/retro-futurist identity.
