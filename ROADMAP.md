@@ -61,6 +61,12 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Separate decorative animation from actual loading readiness; avoid misleading progress or unnecessarily blocking entry. Respect reduced-motion settings.
 - Review the finished effect on a phone during the future visual identity refresh.
 
+### Consistent identity across module transitions
+- Maintain a recognizable LifeOS logo, wordmark, header layout, typography and overall design language across all modules. The operating system should feel unified while environments change color.
+- Command Center button/bar should inherit the active module's accent color, glow and transition animation; preserve its size, location and behavior.
+- Explore a full-spectrum logo containing the three primary pillar colors in the neutral/home environment. On entering a module, illuminate or isolate its corresponding color while retaining the same logo silhouette and LifeOS lettering. Health sub-environments can use their established teal (Diary) and cyan/blue (Exercise) variants.
+- The final logo treatment and full three-color palette remain undecided; compare a stable header against a selectively illuminated emblem during the future visual identity refresh. Do not replace the existing logo prematurely.
+
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
 - Preserve local data, rolling budget balances, ledger history, backups and existing health records. No silent data loss or reset. Test migrations and financial regression before release. Avoid public personal data and credentials.
