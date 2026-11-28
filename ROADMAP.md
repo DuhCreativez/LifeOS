@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.6. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.7. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -8,8 +8,8 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 | 09.4 | Released — phone testing pending | Exercise library, custom exercises, free workout logging |
 | 09.5 | Released — phone testing pending | Reusable routine builder, filtered/randomized routine generator, routine import |
 | 09.6 | Released — phone testing pending | Individual exercise graphs, goals/missions, experience, developmental phases |
-| 09.7 | Next | Physical profile, body measurements, muscle/body map, injuries and recovery |
-| 09.8 | Planned | AI-assisted structured imports, portable health reports, medical record exchange |
+| 09.7 | Released — phone testing pending | Physical profile, body measurements, muscle/body map, injuries and recovery |
+| 09.8 | Next | AI-assisted structured imports, portable health reports, medical record exchange |
 
 ## 09.3 — Health and Diary
 - Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.
@@ -51,6 +51,8 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Optional body weight, measurements, front/back muscle/body map showing logged training and self-reported limitations (not diagnosis or measured recovery).
 - Record injury/condition history, discomfort, affected body regions, restrictions, recovery notes. Make generator respect explicit restrictions, with user review.
 - Distinguish user-reported from clinician-confirmed information.
+
+- Implementation: dated optional body measurements (lb/kg and in/cm), editable history and latest-per-date trends; interactive schematic front/back body map with 7/30/90-day/all filters and separate primary/secondary set involvement and reported concern outlines; region-specific conditions and recovery observations (discomfort, energy, sleep, notes), self-reported vs user-reported clinician confirmation, active/monitoring/resolved conditions. Explicit active exclusions by exercise, muscle, equipment or category filter generated routines; existing routines display a conflict warning on start. No inferred diagnoses, recovery status, injury-safe claims or XP for physical measurements/discomfort. Personal data remains local and unencrypted; existing records/backups retained. Phone testing pending.
 
 ## 09.8 — AI and portable records
 - No paid AI API required initially: copyable standardized prompt, versioned structured exchange format, paste or file import, validation, duplicate detection, preview and approval before committing. Support workouts, routines, health observations and profile records.
