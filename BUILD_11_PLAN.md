@@ -46,3 +46,12 @@ Synthetic fixtures: missing/stale symptoms, multiple regions, sidedness, active 
 Open decisions: initial catalog breadth/count versus reviewed quality; detailed form styles and non-contact disciplines; whether to prioritize the user's familiar movements; clinician-review availability; exact check-in UX and intensity/time defaults. No numeric pain thresholds or specific therapeutic programs approved. The proposed build breakdown is flexible.
 
 11.1 implementation details and validation: MOVEMENT_CATALOG.md and BUILD_11_ROADMAP.md. The pilot has five entries; Qigong/Tai Chi are 11.2. Clinical safety mapping remains unreviewed.
+
+## 11.2 — Financial expense tracking (owner-approved scope addition)
+Owner explicitly requested inclusion in the same 11.2 update as Qigong/Tai Chi. Implement as a separately testable workstream:
+- Ordinary expenses such as groceries and fuel can be categorized and tracked without setting up or prefunding a budget. Use the existing ledger, account and category IDs; make Unallocated Funds the clear default, with optional funded envelope selection. Keep bill-payment workflow and existing tax classifications intact.
+- Show actual spending totals by category and selected time period (day/week/month/year or custom range), independent of envelope targets. A category may coexist with a funded envelope; count each transaction exactly once.
+- Keep recurring obligations, intentionally funded envelopes and tracking-only categories distinct. Preserve existing balances, all historical entries, rolling budgets, backup compatibility and account/cash invariants. Never silently delete or convert a funded grocery/fuel envelope. Any conversion or balance transfer requires explicit user approval.
+- Review distribution behavior so everyday spending has accessible unallocated cash; propose a configurable spending/operating buffer before surplus savings allocation, preserving required funding and manual approval. Exact buffer amount/default and treatment of existing envelopes remain open; no automatic change to allocation policy without owner approval.
+- Test direct expense recording, funded expense, bill payment, period boundaries, category totals, no double counting, insufficient available funds, ledger balance, old backup restore and recommendation behavior. Keep ordinary entry simple. No real personal data in repository.
+11.2 is planned, not implemented. Keep the two workstreams independently testable, then release together; use a subpatch if necessary rather than compromise accounting integrity.
