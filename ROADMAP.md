@@ -1,12 +1,12 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.4. Phone testing pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current released application: Build 09.5. Phone testing pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
 | 09.3 | Released — phone testing pending | Diary, simplified Health navigation, animated section color transitions, global button spacing |
 | 09.4 | Released — phone testing pending | Exercise library, custom exercises, free workout logging |
-| 09.5 | Next | Reusable routine builder, filtered/randomized routine generator, routine import |
+| 09.5 | Released — phone testing pending | Reusable routine builder, filtered/randomized routine generator, routine import |
 | 09.6 | Planned | Individual exercise graphs, goals/missions, experience, developmental phases |
 | 09.7 | Planned | Physical profile, body measurements, muscle/body map, injuries and recovery |
 | 09.8 | Planned | AI-assisted structured imports, portable health reports, medical record exchange |
@@ -32,6 +32,9 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Users create, name, edit, reuse their own workout routines.
 - Generator can create focused or randomized routines, filtered by muscle group, equipment, experience, time, objective and recorded limitations as those become available. Allow preview and editing, not arbitrary unsafe exercise combinations.
 - Support reviewable routine imports; structured exchange expanded in 09.8.
+
+- 09.5 usability: full-width session and library views, immediate search results with collapsible filters, larger set/reps/load controls, collapsed measurement/unit settings, optional session naming, explicit start/continue, repeat history as a blank new session, save history as a named reusable routine. Added machine-assisted pull-up to the offline catalog.
+- Routine generator uses approximate time, focus muscle, equipment, level, objective and manual exclusions; review before saving. JSON paste import is reviewable. Clinical restrictions and medical records remain deferred to 09.7–09.8.
 
 ## 09.6 — Progress and gamification
 - Individual exercise profiles, progress graphs, personal records, user-defined goals and missions.
