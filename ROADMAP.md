@@ -54,6 +54,13 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - Keep neon lighting, section color identities, legibility and mobile performance. Review concepts with the user before replacing the current branding.
 - Schedule this as a separate design pass when ready; do not disrupt the approved 09.3–09.8 feature sequence.
 
+### Welcome screen / entry portal
+- Change the welcome background to near-black or pure black for strong contrast; keep the rest of the app's section themes intact.
+- Retain the circular entry portal and its slow, deliberate illumination animation. Increase neon brightness, bloom and contrast as the ring fills, with a compelling fully illuminated ready-to-enter state.
+- Animate the central daily planetary glyph/symbol so it gradually fills with light and glows vividly alongside the ring. Preserve the existing daily symbolic theme logic.
+- Separate decorative animation from actual loading readiness; avoid misleading progress or unnecessarily blocking entry. Respect reduced-motion settings.
+- Review the finished effect on a phone during the future visual identity refresh.
+
 ## Release discipline
 - Keep Financial functionality and combined history intact; fix bugs separately as testing warrants.
 - Preserve local data, rolling budget balances, ledger history, backups and existing health records. No silent data loss or reset. Test migrations and financial regression before release. Avoid public personal data and credentials.
