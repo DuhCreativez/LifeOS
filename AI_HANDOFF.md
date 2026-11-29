@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
 **Last reconciled:** 2026-11-29. **Application release:** 11.6.1 (UI label: Build 11.6.1). **Schema:** 2. **Cache:** 11.6.1.
-**Application baseline commit:** 11.6.1 release (see Git history).
-**Deployment:** 11.6.1 status to verify; owner visual approval pending.
+**Application baseline commit:** `4ed60a91a43ba98256cfc4d31496f28980d5271c` (11.6.1).
+**Deployment:** owner reports liking the open-form appearance; exact Pages status and exhaustive device checks not independently verified in this documentation checkpoint.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -135,3 +135,7 @@ Next 11.7 body awareness and Night City alerts; finish outstanding content in sm
 
 ## 11.6.1 visual correction
 11.6.1 visual correction following owner device feedback: replace prior field-only CSS with open form surfaces (remove side/bottom borders, rounded boxes, panel fills and shadows on entry forms); use pillar-scoped bright divider colors rather than root-resolved accent; clear exercise/set/collapser containers with strong horizontal separators; retain boxed actions, data-only cards, native checkboxes and dialogs, extend input rules to budget editor and app access. Show current build and update-ready text. Cache 11.6.1; no storage, accounting, workout data, catalog or eligibility changes. Syntax and source checks passed; representative 360px Chromium fixture with prior conflicting rules verified input edges, open form panels, retained buttons and data card, chevron container and financial/health/goals colors. Full deployed app and actual phone rendering not tested (network inaccessible from browser test environment). Owner review pending; do not advance to 11.7 until visual result approved. Existing service worker requires explicit apply for cached clients; don't clear site data.
+
+## Permanent visual direction — owner approved 2026-11-29
+
+The owner likes the 11.6.1 open/native-style forms and now requests stronger visual hierarchy, neon color/focus, differentiated actions, responsive microinteractions and beautiful, simple explanations for complex information entry. Adopt [LIFEOS_DESIGN_SYSTEM.md](LIFEOS_DESIGN_SYSTEM.md) as a standing design standard: native skeleton, cyberpunk nervous system; guided attention and truthful satisfying feedback, not clutter or compulsive engagement. Next feature checkpoint is 11.6.2 hierarchy and delight pass (planning approved, not implemented), then 11.7 body awareness plus all-module Night City alert audit. Retain open inputs, boxed actions, original emblem and pillar identities, reduced motion, native behavior and data integrity. Theme variants remain future optional work. Continue small exercise content batches alongside feature builds. Owner's positive feedback is qualitative, not exhaustive device testing.

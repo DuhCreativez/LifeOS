@@ -1,0 +1,72 @@
+# LifeOS visual design system — Guided Neon Simplicity
+
+Owner direction recorded 2026-11-29. Permanent product design standard; 11.6.2 is the first implementation pass. This is an approved direction and proposed implementation detail, not a claim of released code. The owner liked the 11.6.1 open-form appearance on their device and requested stronger differentiation, color, focus and responsive motion.
+
+## Design intent
+
+Native skeleton, cyberpunk nervous system. Preserve familiar platform-native input behavior while making information hierarchy unmistakable. Simplicity means explaining complex tasks in the simplest understandable way, not stripping away personality or hiding essential information. Use visual cues and satisfying, purposeful feedback to help people naturally move from one relevant action to the next. Reward actual accomplishment, not compulsive app use.
+
+Never revert to repeated nested glowing rectangles around data entry. Inputs remain open, with clear neon underlines/dividers; action buttons keep recognizable boundaries. Preserve platform keyboard, select, date picker, checkbox and other native behavior. Reserve enclosing panels for meaningful information groups, actual actions and notices.
+
+## 1. Attention hierarchy
+
+| Tier | Role | Visual treatment |
+|---|---|---|
+| 1 | Primary next action (save, start, finish, record) | Strongest local contrast; clear verb, optional icon, bright pillar-accent border, restrained glow and tactile press response. One dominant action per local task, not every button. |
+| 2 | Active step, selected item, focused field or expanded section | Brighter label, illuminated underline/divider, modest local accent. Active state indicated by text/shape as well as color. |
+| 3 | Secondary actions (add set, edit, view history) | Boxed but quieter; lighter weight, less fill/glow; still accessible. |
+| 4 | Expandable/optional information | Open rows, clear label and large chevron; visibly distinct from buttons; state and optionality explicit. |
+| 5 | Passive metadata and supporting copy | Readable subdued text, clear spacing and grouping; no competing effects. |
+
+Destructive actions remain explicit, separately positioned and use semantic styling; never visually suggest a destructive action is the primary next step. Do not hide critical cautions or required fields in optional sections.
+
+## 2. Color and future themes
+
+Retain Cybernetic identity: Financial violet #A500FF, Health ice #45E8FF, Goals crimson #FF1744; Diary retains its calm teal treatment. Retain original multicolor emblem, blade illumination and animation. Use near-black surfaces, readable light text, purposeful accent glow. Pillar color communicates location and focus, not severity. Night City semantic palette: yellow #F5FF00 for warning/recoverable validation and required attention, hot pink #FF007F for blocking failures/destructive warnings, electric blue #008CFF for informational notices, teal for successful completion. Always pair severity with explicit text/icon and ensure contrast; use lighter text when saturated accent is insufficient. 11.7 must audit and unify alerts across every module; 11.6.2 should not introduce conflicting colors.
+
+Proposed shared CSS tokens: --surface, --text, --text-muted, --identity, --identity-bright, --field-divider, --focus-ring, --action-primary, --action-secondary, --glow-strength, --motion-fast, --motion-standard, --nc-warning, --nc-error, --nc-info, --success. Reuse existing tokens where practical rather than duplicate. Make themes swappable without changing semantics or behavior. Alternative cyberpunk palettes remain a future option, not scope for this release; no final names or palettes approved.
+
+## 3. Fields, navigation and section rhythm
+
+- No enclosing field outline or form-panel box; bright underline/row separator, label above or alongside where appropriate, obvious units and examples. Preserve native widgets and focus visibility.
+- Active field: brighter underline and label, short local glow transition; inactive fields remain legible. Invalid state: clear reason and fix, not color alone. Do not suppress native validation.
+- Section headings use stronger typographic contrast, accent dividers and optional meaningful icons. Group related questions; avoid ornamental line noise and repeated labels.
+- Collapsers use aligned title, optional summary of contents and a visible chevron; rotate on expansion, reveal smoothly if feasible without jumping or hiding focus. Keep frequently used paths open/simple by default; do not force extra taps to log basic exercise or money.
+- Distinguish primary save/finish/add exercise from secondary add set, edits, export and navigation. Do not change actual submit rules, add compulsory steps or auto-submit when fields change.
+
+## 4. Motion and feedback
+
+Motion must communicate cause and effect. Proposed starting timings: press/focus 100–160 ms, reveal 180–240 ms, completion accent 250–450 ms. Tune after real mobile review, not rigid requirements. Use transform/opacity where feasible; avoid layout-thrashing and perpetual glow/pulse on ordinary controls. One short highlight may draw attention to a relevant newly available action, never a continuous nag.
+
+On valid completion, show an immediate, honest confirmation: saved/recorded/completed only after persistence succeeds. Use subtle pulse/light sweep, text confirmation and existing optional haptics where appropriate. Failure must not celebrate; if saved only in memory, clearly say so. Do not imply money was transferred, fitness readiness established, or medical benefit achieved. Keep reduced-motion behavior: no nonessential animation, immediate state changes and all textual feedback retained. No flashing, autoplay sound, attention traps, variable rewards, streak punishment, deceptive urgency, or pressure to train through pain. The user should feel encouraged and in control.
+
+## 5. Module examples
+
+| Module | Flow and personality |
+|---|---|
+| Financial | Violet; amount, source/account, date, optional allocations, explicit record action. Show totals and validation separately from editable fields. Completion confirms actual ledger save only. |
+| Exercise | Ice; exercise heading, active set/entry, relevant measures, quieter add set, prominent add exercise and finish/save at correct context. Clear optional measurements and notes; keep routine/history paths intact. |
+| Diary | Calm teal; generous quiet writing space, optional mood, unobtrusive save feedback. No score or pressure to disclose. |
+| Goals | Crimson; clear current goal/project, next meaningful step, optional details and completion feedback. Crimson pillar identity is not itself an error. |
+| Command Center | Existing dials and pillars retain their identity; prioritize actual next tasks and meaningful progress, not a wall of competing highlights. |
+
+## 6. Build 11.6.2 scope and sequence
+
+1. Inspect current main, actual 11.6.1 CSS/DOM and existing event handlers; inventory components and existing animations.
+2. Establish shared token roles and action hierarchy, then apply consistently to Financial, Health (Exercise and Diary), Goals, and relevant dialogs. Keep existing data-only cards and open-form baseline.
+3. Implement focus-within styling, accessible collapsers, meaningful active states and restrained interaction motion. Reuse existing handlers rather than add duplicate listeners. Add truthful save/completion response using existing persistence outcome and Night City roles; comprehensive alert audit remains 11.7.
+4. Test component styles and workflows with synthetic data; take real rendered phone-width and desktop screenshots where possible. Compare against 11.6.1 for layout, clear hierarchy and visual regressions. Verify reduced motion, focus, touch, text contrast, no accidental actions, long labels, mobile keyboard behavior and offline/update path. Source-only assertions are not visual proof.
+5. If feasible in the same stage, continue one small independently tested exercise content batch per EXERCISE_CONTENT_QUEUE.md; keep it separate from visual code and report real coverage only.
+6. Bump app/cache version for actual release, preserve local keys/schema/ledger/history/manifest and original logo. Update CHANGELOG, AI_HANDOFF, roadmap and record exact deployment. Review on owner device before advancing to 11.7.
+
+## Acceptance checklist
+
+- Input fields are unmistakably not buttons; forms are not surrounded by nested boxes.
+- Primary, secondary, expandable, passive, selected and destructive states are immediately distinguishable without relying solely on color.
+- Eye is drawn to the appropriate next action, with no distracting competing glow or pulsing.
+- Native controls, touch targets (aim for at least 44 CSS px), visible keyboard focus, accessible labels/status, contrast and reduced motion are preserved.
+- Success feedback matches actual outcome; validation and errors remain readable and actionable.
+- Financial, exercise, diary and goals workflows, history/drafts, backup and safety gates remain intact.
+- Owner review of real device visuals is the final design approval; report missing tests honestly.
+
+This specification governs future UI work beyond 11.6.2. Individual timing, exact intensity and layouts are implementation starting points subject to owner review. Do not claim the system is implemented until code and tests are committed.
