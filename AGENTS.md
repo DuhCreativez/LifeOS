@@ -22,3 +22,7 @@ These are project instructions for future coding agents and human contributors. 
 - Health guidance and gamification must not imply diagnosis, medical readiness or encourage training through pain.
 - Visual changes must preserve original per-blade color/shape and smooth illumination unless owner explicitly requests otherwise; never revert to recolored static module logos. Honor reduced motion.
 - Separate user-approved requirements, implemented features, proposed ideas, and verified test results. Never present a proposed or deferred feature as done.
+
+## Standing exercise content workstream — owner approved 2026-11-29
+
+Every subsequent feature build (11.6, 11.7, 11.8, 11.9, 11.10 and later) includes a separate, independently testable exercise reference batch until the backlog is exhausted. See [EXERCISE_CONTENT_QUEUE.md](EXERCISE_CONTENT_QUEUE.md) for the workflow, priorities and next stable IDs. Default 10–15 candidate records per batch; reduce to 5–10 for complex forms/clinical references. This is a practical workload cap, not a quota of verified matches. Never fabricate entries to meet it. Commit and validate each batch independently (or one atomic feature release with separate test results); stop at a safe checkpoint and record remaining candidates if interrupted. Continue feature work without waiting for all 1,008 entries. Reference work does not grant generation eligibility or modify personal data.
