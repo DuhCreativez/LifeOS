@@ -1,6 +1,9 @@
 # LifeOS changelog
 
-Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.3 and cache 11.3.0.
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.4 and cache 11.4.0.
+
+## 11.4 — 2026-11-29
+- Simplified training menu and expandable advanced tools; detail navigation preserves routine/workout destination and library state. Existing progress/history available. 30 grouped model checks passed; device test pending. Body diagrams and video panels deferred to 11.4.1 and 11.4.2.
 
 ## 11.3 — 2026-11-28
 - Add 58 source-linked exercises across eight disciplines; 1,008 built-ins, all 950 prior entries identical. Existing manual logging and filters; no generator expansion or clinical clearance. 32 grouped model regression checks passed. No app script, manifest or local data changes; device testing pending.

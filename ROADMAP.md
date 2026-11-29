@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.3 (cache 11.3.0); Pages and device verification pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.4 (cache 11.4.0); Pages and device verification pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -163,3 +163,6 @@ Every exercise should eventually have a matched YouTube demonstration and front/
 
 ## 11.6 — Owner-approved borderless input design (2026-11-29)
 Owner explicitly confirmed: buttons/action controls retain their existing boxed neon appearance; individual input fields must have no enclosing boundaries (no top, side or rounded outline borders), with a clearly visible bright neon horizontal divider between each field/row. Apply consistently to Financial, Health and Goals, including text/number inputs, selects, date fields, textareas and allocation/workout input rows. Percentage action buttons remain boxed. Keep current layout, pillar-specific accent colors and semantic warning/error/info colors; section containers, status notices and navigation/action buttons are not targets of the border removal. Use a distinct accessible focused underline and appropriate tap targets, labels, contrast, keyboard behavior and invalid-field indicators; preserve native controls as needed. Avoid unnecessary nested boxes and excessive glow. Verify mobile and desktop input layouts, including multi-column fields, validation, allocation and workout editing. Styling only; no accounting, health logic, storage/schema or workflow changes from this decision. Implement with 11.6 alongside universal recording; not a released feature. No screenshot or personal financial figures copied into public repository.
+
+## 11.4 — Interface organization (2026-11-29)
+Implemented first scoped 11.4 release: Start/Resume workout, My Routines, Exercise Library, Progress & records, History at top; advanced generator, missions, physical profile/recovery and AI tools in expandable section. Exercise detail accessible from library, routine builder, active workout and progress; metadata and restriction notice, context-aware Add, origin-aware Back, retained search/page, optional progress/history (expanded from progress). Quick Add remains unchanged. 30 grouped stub-DOM/model tests passed (24 regression + 6 navigation groups); real browser/mobile and offline install not tested. Catalog, manifest, storage schema and financial logic unchanged. Next 11.4.1 dynamic body diagrams; 11.4.2 YouTube reference panels; 11.5 advanced filters and verified video batches. 11.4 overall reference scope not complete yet. 11.6 borderless neon-divider input rule retained. Native splash deferred.
