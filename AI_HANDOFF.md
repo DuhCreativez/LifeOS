@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.8 (UI label: Build 11.8). **Schema:** 2. **Cache:** 11.8.0.
-**Application baseline commit:** 11.8 application release (see Git history).
-**Deployment:** 11.8 Pages status to verify; 11.7 exact run 46289589250 completed/success. Device review deferred.
+**Last reconciled:** 2026-11-29. **Application release:** 11.9 (UI label: Build 11.9). **Schema:** 2. **Cache:** 11.9.0.
+**Application baseline commit:** 11.9 application release (see Git history).
+**Deployment:** 11.9 Pages status to verify; device review deferred.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -165,3 +165,7 @@ Next: owner review, then 11.8 adaptive generation.
 
 ## 11.8 checkpoint
 11.8 first adaptive general-training generator: separate proposal/review/start or edit-as-manual flow, four functioning general modes (strength, cardio, mixed, mobility/balance), traditional movement and gentle recovery modes explicitly unavailable for automatic selection pending eligibility review. Existing 38 legacy general-training IDs only; no catalog promotion or claim of reviewed clinical demand metadata. Filter equipment, experience, primary muscle focus for main activities, explicit restrictions and text exclusions; prioritize diverse primary muscles; preparation/main/complementary/cooldown when eligible, bounded estimates including rest/setup, optional unused time; lower reported energy reduces proposed volume. No forced candidates, no load prescription, no inference of clinical clearance. Recheck current check-in identity, expiry, restrictions, candidate eligibility and time budget before approval. Remove proposed activities or edit as manual routine; actual measurements remain blank. Legacy generateRoutine retained for regression comparison, UI now uses adaptiveProposal. Existing manual routines/logging, financial and private data/schema 2, 1,008 catalog entries and reference placeholders unchanged. Owner deferred video research and visual polish; no content batch. 96 grouped model/source checks passed. Limitations: no reviewed eligibility for traditional/recovery, no detailed biomechanical demand screening or tolerance learning, no ordered-form generation until eligible, approximate planning not measured duration, one equipment filter, no full browser/device/offline verification. 11.9 response memory next.
+
+
+## 11.9 checkpoint
+11.9 physical response memory core: optional before/during/after and next-day/later observations from active or saved workouts, per-exercise stable IDs, self-reported comfort/change/stopped state, region, discomfort, effort, actual activity minutes and notes. Separate additive exerciseResponses array, validation/backup/restore protection, independent records survive stopped/discarded drafts, link observations to completed session via instance ID, do not double count reported time. History/delete, exercise detail, active workout, saved workout and optional health report (notes off by default). Recent worse/stopped observations exclude that exact exercise from automatic suggestions and recheck before approval for 30 calendar days (conservative implementation choice, not a diagnosis or clearance at expiry); no automatic load increase or restriction override, unknown is not tolerance. Existing manual logging, routine flow, 11.7 check-in and restriction gates preserved. No clinical inference or automatic treatment, no extra eligibility promotion. No video research or visual polish per owner deferral; all 1,008 built-in reference entries unchanged. 108 grouped model/source checks passed. Actual browser/mobile, live alerts, offline and full integration testing pending 11.10; no automatic reminders or background monitoring, next-day follow-up is manually entered. Next 11.10 integration.
