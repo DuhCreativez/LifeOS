@@ -1,3 +1,6 @@
+## 11.10.2 — 2026-11-29
+- 11.10.2 — Owner requested 1.5-second welcome charge, dim light while charging and bright neon invitation at completion. Progress ring and glyph stay muted until ready; ready ring, glyph, Enter LifeOS label and System Ready use the existing daily neon accent. Short 180 ms glow transition, steady ready state (no repeated pulse or flash), reduced-motion preference, immediate tap-to-enter and existing exit behavior preserved. No other layout, data or schema change. 125 grouped model/source checks passed; live visual review pending.
+
 ## 11.10.1 — 2026-11-29
 - 11.10.1 — Owner requested faster welcome-screen animation: progress-ring ignition duration reduced from 3000 ms to 2200 ms of visible animation time. Immediate tap-to-enter, reduced-motion preference, hidden-tab pause and existing exit transition remain unchanged. No data/schema or layout change. 123 model/source checks passed; live timing review pending. Prior 11.10 live Chrome review: five synthetic use cases passed, expanded references and desktop inspected, offline reload worked; Android and complete accessibility/financial acceptance pending.
 
