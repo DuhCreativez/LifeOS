@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.5 (UI label: Build 11.5). **Schema:** 2. **Cache:** 11.5.0.
-**Application baseline commit:** `4faa602d78badd33f692dd8459196efa8d085ff1` (11.5).
-**Deployment:** 11.5 Pages completed / success at checkpoint. [Exact application release run](https://github.com/DuhCreativez/LifeOS/actions/runs/46278977096). Browser/phone checks pending.
+**Last reconciled:** 2026-11-29. **Application release:** 11.6 (UI label: Build 11.6). **Schema:** 2. **Cache:** 11.6.0.
+**Application baseline commit:** 11.6 release commit (see Git history).
+**Deployment:** 11.6 Pages status to verify; device checks pending.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -126,3 +126,8 @@ Next: finish progressive 11.5.x data review and 11.6 after owner review. Keep pe
 ## Standing exercise content workstream — owner approved 2026-11-29
 
 Every subsequent feature build (11.6, 11.7, 11.8, 11.9, 11.10 and later) includes a separate, independently testable exercise reference batch until the backlog is exhausted. See [EXERCISE_CONTENT_QUEUE.md](EXERCISE_CONTENT_QUEUE.md) for the workflow, priorities and next stable IDs. Default 10–15 candidate records per batch; reduce to 5–10 for complex forms/clinical references. This is a practical workload cap, not a quota of verified matches. Never fabricate entries to meet it. Commit and validate each batch independently (or one atomic feature release with separate test results); stop at a safe checkpoint and record remaining candidates if interrupted. Continue feature work without waiting for all 1,008 entries. Reference work does not grant generation eligibility or modify personal data.
+
+
+## 11.6 checkpoint
+11.6: shared pillar-colored borderless input underlines, distinct chevron collapsers, stronger set/exercise dividers, secondary boxed Add entry/set and primary Add exercise. Added optional hold seconds, rounds, left/right reps, routine duration targets, history/progress and AI import/export support; total minutes takes precedence over hold time; reject whole-form and component timed overlap on new saves/imports while preserving old backups. Existing schema 2, storage keys, financial logic and generation gates unchanged. Content batch A partial: four added instructional records (barbell squat, deadlift, machine leg press, dumbbell bench press), three new indexed direct references (deadlift, leg press, dumbbell press); 10 instructions, 7 matched direct, 1,001 search-only, 997 catalog maps, 11 neutral. No playback or independent map review; four remaining gym A records deferred. 66 grouped model checks passed; actual browser/phone layout, playback and installed offline testing pending.
+Next 11.7 body awareness and Night City alerts; finish outstanding content in small batches alongside features.

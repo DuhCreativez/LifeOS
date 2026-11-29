@@ -124,6 +124,92 @@ const schemaVersion=1,records={
       "checkedOn": "2026-11-29"
     },
     "videos": []
+  },
+  "fedb:Barbell_Squat": {
+    "schemaVersion": 1,
+    "instructionMeta": {
+      "description": "Loaded squat for hip and thigh strength.",
+      "setup": "Position the bar across the upper back using a rack.",
+      "movement": "Bend at hips and knees, then drive through the feet to stand.",
+      "mistakes": "Avoid losing trunk alignment.",
+      "cautions": "Use a controlled range and appropriate rack setup; advanced exercise.",
+      "source": "https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/",
+      "reviewStatus": "source-reviewed text",
+      "checkedOn": "2026-11-29"
+    },
+    "videos": []
+  },
+  "fedb:Barbell_Deadlift": {
+    "schemaVersion": 1,
+    "instructionMeta": {
+      "description": "Floor-to-standing barbell lift.",
+      "setup": "Set up close to the bar, bend hips and knees and grip it.",
+      "movement": "Stand by extending hips and knees; reverse under control.",
+      "mistakes": "Avoid rounding the trunk or moving the bar away from the legs.",
+      "cautions": "Advanced lift; choose manageable resistance.",
+      "source": "https://www.acefitness.org/resources/everyone/exercise-library/6/deadlift/",
+      "reviewStatus": "source-reviewed text",
+      "checkedOn": "2026-11-29"
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Z6gcRfPNcZo",
+        "title": "How to Do a Barbell Deadlift | Proper Form & Technique | NASM",
+        "channel": "National Academy of Sports Medicine (NASM)",
+        "variant": "Conventional barbell deadlift",
+        "verifiedOn": "2026-11-29",
+        "matchStatus": "verified",
+        "sourceNote": "Indexed publisher/title and written movement description checked; playback not viewed."
+      }
+    ]
+  },
+  "fedb:Leg_Press": {
+    "schemaVersion": 1,
+    "instructionMeta": {
+      "description": "Machine-assisted hip and knee extension for thigh and hip strength.",
+      "setup": "Adjust the seat and plant both feet on the platform.",
+      "movement": "Press away, then bend the legs slowly to return.",
+      "mistakes": "Avoid lifting the pelvis from the seat or locking the knees.",
+      "cautions": "Stop the return before the lower back loses its supported position.",
+      "source": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
+      "reviewStatus": "source-reviewed text",
+      "checkedOn": "2026-11-29"
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=cDGOn-yfKJA",
+        "title": "How to do a Leg Press | Proper Form & Technique | NASM",
+        "channel": "National Academy of Sports Medicine (NASM)",
+        "variant": "Two-leg machine press",
+        "verifiedOn": "2026-11-29",
+        "matchStatus": "verified",
+        "sourceNote": "Indexed publisher/title and written movement description checked; playback not viewed."
+      }
+    ]
+  },
+  "fedb:Dumbbell_Bench_Press": {
+    "schemaVersion": 1,
+    "instructionMeta": {
+      "description": "Upper-body resistance press using two dumbbells.",
+      "setup": "Begin with the weights near chest height, elbows bent.",
+      "movement": "Press upward while keeping the trunk steady.",
+      "mistakes": "Avoid losing trunk stability.",
+      "cautions": "Further variation-specific cautions pending review.",
+      "source": "https://www.youtube.com/watch?v=4_QuyfOCI5U",
+      "reviewStatus": "source-reviewed text",
+      "checkedOn": "2026-11-29"
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=4_QuyfOCI5U",
+        "title": "How to do a Dumbbell Bench Press",
+        "channel": "National Academy of Sports Medicine (NASM)",
+        "variant": "Two-arm dumbbell bench press",
+        "verifiedOn": "2026-11-29",
+        "matchStatus": "verified",
+        "sourceNote": "Indexed publisher/title and written movement description checked; playback not viewed."
+      }
+    ]
   }
 };
 const clean=v=>typeof v==="string"&&v.trim()&& !/^not assessed$/i.test(v.trim())?v.trim():null;
