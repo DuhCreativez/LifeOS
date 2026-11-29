@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.6.1 (UI label: Build 11.6.1). **Schema:** 2. **Cache:** 11.6.1.
-**Application baseline commit:** `4ed60a91a43ba98256cfc4d31496f28980d5271c` (11.6.1).
-**Deployment:** owner reports liking the open-form appearance; exact Pages status and exhaustive device checks not independently verified in this documentation checkpoint.
+**Last reconciled:** 2026-11-29. **Application release:** 11.6.2 (UI label: Build 11.6.2). **Schema:** 2. **Cache:** 11.6.2.
+**Application baseline commit:** 11.6.2 application release (see Git history).
+**Deployment:** 11.6.2 exact Pages run to verify; visual owner review pending.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -139,3 +139,8 @@ Next 11.7 body awareness and Night City alerts; finish outstanding content in sm
 ## Permanent visual direction — owner approved 2026-11-29
 
 The owner likes the 11.6.1 open/native-style forms and now requests stronger visual hierarchy, neon color/focus, differentiated actions, responsive microinteractions and beautiful, simple explanations for complex information entry. Adopt [LIFEOS_DESIGN_SYSTEM.md](LIFEOS_DESIGN_SYSTEM.md) as a standing design standard: native skeleton, cyberpunk nervous system; guided attention and truthful satisfying feedback, not clutter or compulsive engagement. Next feature checkpoint is 11.6.2 hierarchy and delight pass (planning approved, not implemented), then 11.7 body awareness plus all-module Night City alert audit. Retain open inputs, boxed actions, original emblem and pillar identities, reduced motion, native behavior and data integrity. Theme variants remain future optional work. Continue small exercise content batches alongside feature builds. Owner's positive feedback is qualitative, not exhaustive device testing.
+
+
+## 11.6.2 checkpoint
+11.6.2 first Guided Neon Simplicity pass: brighter primary actions, quieter boxed secondary actions, explicit selected navigation, active-field label/underline illumination, accent heading bars, collapsible reveal and chevron motion, new-entry highlight, contextual exercise guidance with primary action shifting from Add exercise to Finish & save after recorded entries, routine action differentiation, brief success animation only when storageOK and success severity. Existing open forms, native controls, pillar identities, logo, state schema and business logic retained; respects prefers-reduced-motion. No new theme selector or comprehensive 11.7 alert audit. Content: source-reviewed Romanian deadlift and seated leg curl instructions from ACE, seated leg curl NASM indexed direct match; RDL video withheld due inconsistent description. 12 instruction records, 8 indexed direct matches, 1,000 search-only, 997 catalog-derived anatomical maps; no playback or independent map review. Leg extensions and standing calf raises remain queued. 73 grouped model/source checks passed, including persistence feedback, invalid/incomplete guidance and reference integrity. No actual browser-rendered or phone screenshots, touch/keyboard/contrast or installed offline test in this checkpoint; owner review required.
+Next: owner visual review, then 11.7 body awareness and Night City alerts.

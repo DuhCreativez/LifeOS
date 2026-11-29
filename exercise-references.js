@@ -210,6 +210,44 @@ const schemaVersion=1,records={
         "sourceNote": "Indexed publisher/title and written movement description checked; playback not viewed."
       }
     ]
+  },
+  "fedb:Romanian_Deadlift": {
+    "schemaVersion": 1,
+    "instructionMeta": {
+      "description": "Barbell hip-hinge exercise targeting the back of the thighs.",
+      "setup": "Begin upright with the bar in front of the thighs, feet about hip-width and knees slightly bent.",
+      "movement": "Move the hips backward to lower the bar; return upright by extending the hips.",
+      "mistakes": "Avoid losing the neutral trunk position.",
+      "cautions": "Use a controlled range; do not force a predetermined depth.",
+      "source": "https://www.acefitness.org/continuing-education/certified/february-2018/6896/ace-sponsored-research-what-is-the-best-exercise-for-the-hamstrings/",
+      "reviewStatus": "source-reviewed text",
+      "checkedOn": "2026-11-29"
+    },
+    "videos": []
+  },
+  "fedb:Seated_Leg_Curl": {
+    "schemaVersion": 1,
+    "instructionMeta": {
+      "description": "Seated resistance exercise for knee flexion and the hamstrings.",
+      "setup": "Set the backrest and leg pads for your position; secure the thigh support and hold the handles.",
+      "movement": "Bend the knees against the resistance, then return gradually.",
+      "mistakes": "Avoid rocking the torso or letting the resistance return abruptly.",
+      "cautions": "Stay within a comfortable range and follow the machine setup instructions.",
+      "source": "https://www.acefitness.org/continuing-education/certified/february-2018/6896/ace-sponsored-research-what-is-the-best-exercise-for-the-hamstrings/",
+      "reviewStatus": "source-reviewed text",
+      "checkedOn": "2026-11-29"
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=_2Kd0d-JEUM",
+        "title": "How to do a Seated Leg Curl | Proper Form & Technique | NASM",
+        "channel": "National Academy of Sports Medicine (NASM)",
+        "variant": "Two-leg seated curl machine",
+        "verifiedOn": "2026-11-29",
+        "matchStatus": "verified",
+        "sourceNote": "Publisher, indexed title and written technique match; playback not viewed."
+      }
+    ]
   }
 };
 const clean=v=>typeof v==="string"&&v.trim()&& !/^not assessed$/i.test(v.trim())?v.trim():null;
