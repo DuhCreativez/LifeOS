@@ -16,7 +16,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 | 10.3 | Released | Installed icon refresh and HD branding |
 | 10.4.0 | Superseded | Static isolated logo variants |
 | 10.4.1 | Pages deployed — device confirmation pending | Animated original-color blade illumination |
-| 11 | In progress — 11.3 implemented | Universal movement library, expanded filters and pain-aware adaptive exercise generation; see BUILD_11_ROADMAP.md and BUILD_11_PLAN.md |
+| 11 | In progress — 11.4.2 implemented; next 11.5 | Universal movement library, expanded filters and pain-aware adaptive exercise generation; see BUILD_11_ROADMAP.md and BUILD_11_PLAN.md |
 
 ## 09.3 — Health and Diary
 - Remove Routine and Food from Health navigation; preserve existing records and backup compatibility. Defer nutrition/calorie tracking. Workout routines will belong within Exercise.
