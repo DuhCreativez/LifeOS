@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.9 (UI label: Build 11.9). **Schema:** 2. **Cache:** 11.9.0.
-**Application baseline commit:** 11.9 application release (see Git history).
-**Deployment:** 11.9 Pages status to verify; device review deferred.
+**Last reconciled:** 2026-11-29. **Application release:** 11.10 (UI label: Build 11.10). **Schema:** 2. **Cache:** 11.10.0.
+**Application baseline commit:** 11.10 application release (see Git history).
+**Deployment:** 11.10 Pages status to verify; 11.9 confirmed successful. Device acceptance deferred.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -169,3 +169,8 @@ Next: owner review, then 11.8 adaptive generation.
 
 ## 11.9 checkpoint
 11.9 physical response memory core: optional before/during/after and next-day/later observations from active or saved workouts, per-exercise stable IDs, self-reported comfort/change/stopped state, region, discomfort, effort, actual activity minutes and notes. Separate additive exerciseResponses array, validation/backup/restore protection, independent records survive stopped/discarded drafts, link observations to completed session via instance ID, do not double count reported time. History/delete, exercise detail, active workout, saved workout and optional health report (notes off by default). Recent worse/stopped observations exclude that exact exercise from automatic suggestions and recheck before approval for 30 calendar days (conservative implementation choice, not a diagnosis or clearance at expiry); no automatic load increase or restriction override, unknown is not tolerance. Existing manual logging, routine flow, 11.7 check-in and restriction gates preserved. No clinical inference or automatic treatment, no extra eligibility promotion. No video research or visual polish per owner deferral; all 1,008 built-in reference entries unchanged. 108 grouped model/source checks passed. Actual browser/mobile, live alerts, offline and full integration testing pending 11.10; no automatic reminders or background monitoring, next-day follow-up is manually entered. Next 11.10 integration.
+
+
+## 11.10 checkpoint
+11.10 integration core: universal set metrics now feed body-map involvement (holds, rounds and side reps included), regional reports combine dated recovery, check-in and exercise-response observations with source labels and unknown ratings preserved, body profile links response history. Generated approval requires a main activity, ordered phases, objective/focus and matching budget; cardio-only mixed proposal receives a main phase; low-energy cap remains conservative. Timed routine targets enter timed logging when appropriate and appear in selected JSON/TXT/CSV reports; actual fields stay blank. Drafts visibly warn about current explicit restrictions and recent worsening/stopped responses without blocking ordinary logging. Response linkage checks instance and catalog IDs; deleted workout links identified without deleting observations. 120 grouped model/source checks passed; all 1,008 built-in reference panel renderers checked and 32 service-worker precache paths checked against Git tree (not actual offline browser test). Schema 2, storage keys, manifest identity, financial/diary/goals behavior, catalog, original branding, video CSV and reference data unchanged. 11.9 deployment confirmed success (run 46292957914). Owner deferred visual refinement and video verification. Actual browser/mobile click-through, installed offline/update, accessibility and full alert audit remain deferred; traditional/recovery generation still blocked pending eligibility; no medical clearance or auto load progression. Build 11 functional integration checkpoint, not full device acceptance.
+See [BUILD_11_ACCEPTANCE.md](BUILD_11_ACCEPTANCE.md). Next: owner chooses visual/device review, reference content or further development; no automatic Build 12 scope.
