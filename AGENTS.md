@@ -45,3 +45,8 @@ This checkpoint exports a review template and documents the workflow only; no ap
 
 ## Current reference work priority
 Owner instruction 2026-11-29: table YouTube verification and direct-link research until owner returns reviewed CSV or explicitly resumes. Keep every reference panel and search placeholder visually present. Prioritize interface/functionality; do not block upcoming builds on link research or mark pending links verified. Continue encyclopedia content separately only when requested/appropriate.
+
+
+## Current approved visual checkpoint — 11.11.7
+
+Read the latest 11.11.7 entry in LIFEOS_DESIGN_SYSTEM.md, AI_HANDOFF.md and ROADMAP.md before editing. Owner approved atmospheric radial gradient instruments, borderless native major sections (especially Budget Envelopes) and distinct neon section separators across the app. Current release is 11.11.6; 11.11.7 is planned, not implemented. The latest checkpoint supersedes obsolete next-build references above; preserve established prior visual decisions and data safeguards.
