@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
 **Last reconciled:** 2026-11-29. **Application release:** 11.4.1 (UI label: Build 11.4.1). **Schema:** 2. **Cache:** 11.4.1.
-**Application baseline commit:** 11.4.1 release SHA pending checkpoint.
-**Deployment:** 11.4.1 deployment pending verification; native splash deferred.
+**Application baseline commit:** `2a61cf06c4c06b6439881a1716fb367475579f8c` (11.4.1 application release).
+**Deployment:** 11.4.1 Pages status at checkpoint: queued. [Exact release run](https://github.com/DuhCreativez/LifeOS/actions/runs/46233638564). Repository paths, cache, anatomy module, unchanged catalogs and manifest verified. Real browser and phone testing pending; native splash deferred.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
