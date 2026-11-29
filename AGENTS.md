@@ -41,3 +41,7 @@ On return, parse CSV safely, validate exact stable IDs against latest catalog, r
 
 This checkpoint exports a review template and documents the workflow only; no application code, release version, or verification status changes.
 
+
+
+## Current reference work priority
+Owner instruction 2026-11-29: table YouTube verification and direct-link research until owner returns reviewed CSV or explicitly resumes. Keep every reference panel and search placeholder visually present. Prioritize interface/functionality; do not block upcoming builds on link research or mark pending links verified. Continue encyclopedia content separately only when requested/appropriate.

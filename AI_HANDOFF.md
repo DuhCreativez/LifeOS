@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.6.2 (UI label: Build 11.6.2). **Schema:** 2. **Cache:** 11.6.2.
-**Application baseline commit:** `74e15cb66daf37b03f0119428473196869c93461` (11.6.2).
-**Deployment:** 11.6.2 Pages completed / success at checkpoint. [Exact application release run](https://github.com/DuhCreativez/LifeOS/actions/runs/46288470886). Visual owner review pending.
+**Last reconciled:** 2026-11-29. **Application release:** 11.7 (UI label: Build 11.7). **Schema:** 2. **Cache:** 11.7.0.
+**Application baseline commit:** 11.7 application release (see Git history).
+**Deployment:** 11.7 Pages status to verify; device review pending.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -155,3 +155,9 @@ On return, parse CSV safely, validate exact stable IDs against latest catalog, r
 
 This checkpoint exports a review template and documents the workflow only; no application code, release version, or verification status changes.
 
+
+
+## 11.7 checkpoint
+11.7 first body awareness and Night City alert pass: optional self-reported check-in with symptom/urgent-concern choices, sided regions, optional discomfort/energy, provoking movement and notes; history, delete, backup validation, opt-in health-report export with private notes omitted by default. Additive bodyCheckins key (schema 2, no migration); four-hour/same-local-day expiry, missing/stale/uncertain/symptom gates pause automatic generation, explicit urgent concern stops generation, only current no-symptom/no-concern report passes check-in gate (not clearance); existing explicit restriction filtering preserved; manual workouts/routines remain unchanged. Four-hour expiry and conservative gate are implementation choices, subject to owner review. Shared Night City alert surfaces and semantic labels, update existing financial shortfall/body-map/restriction visuals, preserve toast feedback and native browser dialogs. Reference deck visibly groups anatomy, video placeholder, movement reference where applicable, encyclopedia and separate personal progress; no video research, links or catalog content changes by owner instruction. 1,008 built-ins, 8 indexed matches, 1,000 search-only, 12 instruction records; CSV verification deferred. 84 grouped model/source checks passed; full browser/device layout, complete alert-path audit, real keyboard/touch/contrast and offline testing still pending. No clinical screening or medical advice, no adaptive generation or response-memory implementation yet.
+Owner instruction 2026-11-29: table YouTube verification and direct-link research until owner returns reviewed CSV or explicitly resumes. Keep every reference panel and search placeholder visually present. Prioritize interface/functionality; do not block upcoming builds on link research or mark pending links verified. Continue encyclopedia content separately only when requested/appropriate.
+Next: owner review, then 11.8 adaptive generation.
