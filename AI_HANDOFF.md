@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.4.2 (UI label: Build 11.4.2). **Schema:** 2. **Cache:** 11.4.2.
-**Application baseline commit:** `79bfa0e0d5c3d72cd46c84ff622f647d294cd136` (11.4.2 application release).
-**Deployment:** 11.4.2 Pages status at checkpoint: in_progress. [Exact release run](https://github.com/DuhCreativez/LifeOS/actions/runs/46277883456). 11.4.1 exact release deployment succeeded; real browser and phone testing still pending. Native splash deferred.
+**Last reconciled:** 2026-11-29. **Application release:** 11.5 (UI label: Build 11.5). **Schema:** 2. **Cache:** 11.5.0.
+**Application baseline commit:** 11.5 release commit (see Git history; prior app 79bfa0e0d5c3d72cd46c84ff622f647d294cd136).
+**Deployment:** 11.5 Pages status to verify after commit; browser/phone checks pending.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -117,3 +117,8 @@ Implemented original offline front/back schematic SVG diagrams via exercise-anat
 
 ## 11.4.2 — YouTube reference interface (2026-11-29)
 Added an optional collapsible Video demonstration panel after body maps, safe external YouTube links, canonical direct-link validation and reviewed-metadata rendering (synthetic fixtures only). All 1,008 built-ins currently have explicitly labeled search-only fallback; zero verified direct videos. Custom entries receive a URL-encoded search; no catalog match means no panel. No autoplay, iframe, API key, automatic network request, catalog changes, storage migration, generator or finance changes. 45 grouped stub-DOM/model checks passed, including the prior 37; browser/phone and installed/offline verification pending. 11.5 next: classification, advanced filters, reviewed encyclopedia fields and first verified video batch.
+
+
+## 11.5 — 2026-11-29
+11.5 core implemented: optional practice/discipline/style, region, purpose, posture, intensity, impact, movement demand and restriction filters; active recorded restriction match is not clearance; reset, existing search/quick-add and navigation retained. Add offline stable-ID reference module and encyclopedia panel with honest pending states. 1,008 built-ins unchanged; 4 public indexed NASM direct references matched by title, channel and technique text (playback not independently tested), 1,004 search-only, 6 source-reviewed instruction records, 997 catalog-derived anatomy maps and 11 neutral. No clinical review or generator eligibility change. 57 grouped model checks passed; real browser/phone, playback and installed/offline tests pending. Initial 25–50 video target not reached; progressive 11.5.x data batches remain open.
+Next: finish progressive 11.5.x data review and 11.6 after owner review. Keep permanent cyberpunk styling, shared theme tokens, borderless inputs, distinct collapsers, neon dividers and action hierarchy. 11.7 also applies Night City alert colors to all modules (yellow recoverable warnings, pink blocking failures, blue info; retain existing semantic palette). Do not implement those UI changes in 11.5.

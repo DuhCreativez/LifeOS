@@ -1,6 +1,9 @@
 # LifeOS changelog
 
-Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.4.2 and cache 11.4.2.
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.5 and cache 11.5.0.
+
+## 11.5 — 2026-11-29
+- 11.5 core implemented: optional practice/discipline/style, region, purpose, posture, intensity, impact, movement demand and restriction filters; active recorded restriction match is not clearance; reset, existing search/quick-add and navigation retained. Add offline stable-ID reference module and encyclopedia panel with honest pending states. 1,008 built-ins unchanged; 4 public indexed NASM direct references matched by title, channel and technique text (playback not independently tested), 1,004 search-only, 6 source-reviewed instruction records, 997 catalog-derived anatomy maps and 11 neutral. No clinical review or generator eligibility change. 57 grouped model checks passed; real browser/phone, playback and installed/offline tests pending. Initial 25–50 video target not reached; progressive 11.5.x data batches remain open.
 
 ## 11.4.2 — 2026-11-29
 - Added an optional collapsible Video demonstration panel after body maps, safe external YouTube links, canonical direct-link validation and reviewed-metadata rendering (synthetic fixtures only). All 1,008 built-ins currently have explicitly labeled search-only fallback; zero verified direct videos. Custom entries receive a URL-encoded search; no catalog match means no panel. No autoplay, iframe, API key, automatic network request, catalog changes, storage migration, generator or finance changes. 45 grouped stub-DOM/model checks passed, including the prior 37; browser/phone and installed/offline verification pending. 11.5 next: classification, advanced filters, reviewed encyclopedia fields and first verified video batch.
