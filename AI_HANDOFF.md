@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.11.3 (UI label: Build 11.11.3). **Schema:** 2. **Cache:** 11.11.3.
-**Application baseline commit:** 11.11.3 release commit (see Git history); previous 11.11.2: 37e2675b0d152e022a88334279b84547369ac30e
-**Deployment:** 11.11.3 status to verify.
+**Last reconciled:** 2026-11-29. **Application release:** 11.11.4 (UI label: Build 11.11.4). **Schema:** 2. **Cache:** 11.11.4.
+**Application baseline commit:** 11.11.4 release commit (see Git history); previous 11.11.3: 81a136e988dc25188632a7871203e2b542c97412
+**Deployment:** 11.11.4 status to verify.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -215,3 +215,9 @@ Browser acceptance: exact candidate 31c70520caac04eef5177d42d8e7ca2c8860b4fc loa
 
 ## 11.11.3 checkpoint
 11.11.3 — Owner approved home appearance except Daily amounts; financial clarity pass. Daily amounts now a compact date/income/expense table in the existing disclosure. Funding forecast highlights estimated daily gross, organizes existing metrics in a compact grid, moves assumptions into disclosure, removes duplicate backup shortcut. Life Bank explanatory paragraph removed; existing buttons and totals retained. Budget balances and spending separated into labeled columns; monthly category breakdown uses existing proportional bars; shortened redundant descriptions while retaining warnings, labels and source attribution. Existing calculation, data, schema, themes and records unchanged. 152 existing model/source checks passed; rendered review and deployment unverified. Next: owner visual feedback and additional copy refinement module by module.
+
+
+## 11.11.4 checkpoint
+11.11.4 — Chromatic Hierarchy (owner approved): compact native expandable information controls now use a contrasting accent independent of the surrounding module/box color. Six theme-specific Financial/Health/Goals disclosure accent combinations, muted tertiary accent for nested details, 16px purpose-specific line icons (chart, forecast, wallet, filters, measurements, notes, history, anatomy, video, reference, settings), thin dividers rather than boxed optional detail controls, consistent chevron and subtle open/hover/focus treatment. Native details/summary behavior, minimum 44px touch target, reduced motion and semantic warning/error colors retained. Existing action buttons, input fields, actual calculations, private records, storage keys/schema 2, reference data and logo unchanged. No video research. Candidate Chrome review in isolated synthetic context: all six theme switches and Daily amounts/Settings targets disclosure, Financial forecast and Exercise advanced disclosure opened/closed correctly; inspected 412px screenshots, 320px and 1440px exercise viewport checks; no horizontal overflow or JS page exceptions. Actual installed Android, exhaustive per-panel/theme review, keyboard/contrast audit and deployed offline/update verification pending. Next: owner visual feedback on contrast and further module-specific refinements.
+
+11.11.4 regression suite: 158 grouped model/source checks passed (including six new disclosure checks).
