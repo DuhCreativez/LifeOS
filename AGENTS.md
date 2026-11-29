@@ -50,3 +50,8 @@ Owner instruction 2026-11-29: table YouTube verification and direct-link researc
 ## Current approved visual checkpoint — 11.11.7
 
 Read the latest 11.11.7 entry in LIFEOS_DESIGN_SYSTEM.md, AI_HANDOFF.md and ROADMAP.md before editing. Owner approved atmospheric radial gradient instruments, borderless native major sections (especially Budget Envelopes) and distinct neon section separators across the app. Current release is 11.11.7; the atmospheric direction is implemented. The latest checkpoint supersedes obsolete next-build references above; preserve established prior visual decisions and data safeguards.
+
+
+## Current input design checkpoint — 11.11.8
+
+Preserve the latest implemented four-level guided input hierarchy in LIFEOS_DESIGN_SYSTEM.md: primary inputs prominent, required details compact, supporting fields quiet, optional fields progressively disclosed. Current app release 11.11.8; prior visual rules remain in force.
