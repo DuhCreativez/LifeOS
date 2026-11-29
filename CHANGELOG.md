@@ -1,6 +1,9 @@
 # LifeOS changelog
 
-Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.4 and cache 11.4.0.
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.4.1 and cache 11.4.1.
+
+## 11.4.1 — 2026-11-29
+- Add offline schematic exercise anatomy with two views, primary/secondary muscle fills and involved-region outlines. 997 entries highlight areas, 11 neutral; all built-in tags recognized. 37 model checks passed. Mapping is catalog-derived, not clinical review. Phone visual testing pending.
 
 ## 11.4 — 2026-11-29
 - Simplified training menu and expandable advanced tools; detail navigation preserves routine/workout destination and library state. Existing progress/history available. 30 grouped model checks passed; device test pending. Body diagrams and video panels deferred to 11.4.1 and 11.4.2.
