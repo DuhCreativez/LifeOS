@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.10.4 (cache 11.10.4); visual review underway.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.11 (cache 11.11.0); visual review underway.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -233,3 +233,6 @@ Owner instruction 2026-11-29: table YouTube verification and direct-link researc
 
 
 Browser acceptance: exact candidate 31c70520caac04eef5177d42d8e7ca2c8860b4fc loaded via Playwright route interception with unchanged production assets in isolated Chrome mobile context (412×915; service workers blocked). Verified $300 income, $65 grocery purchase from unallocated cash with zero reserve, edit $300 funding target and save stable category link, create unlinked Allocated Funds, allocate $40 groceries and $50 holding, $20 groceries paid from holding and $10 from own reserve. Final $95 spent, $30 grocery reserve, category summary/overview and persistence after reload confirmed; no page exceptions or horizontal overflow. Inspected rendered card. All 137 model/source checks rerun on final candidate. User's actual data untouched. Existing recommendation and target semantics unchanged; manual targets remain reserve targets, not spending limits. Live PWA update and actual Android acceptance pending.
+
+
+11.11 Visual Intelligence first pass: six selectable color palettes via top Theme button; original Cybernetic default, appearance preference separate device-local key; preserve emblem, daily welcome and semantic alerts. Shared identity tokens and selected instrument/health/budget accents, not a complete recoloring of every legacy illustration. Seven-day actual income/expense chart with expandable daily values, training rhythm (no streak penalties), project mission completion and proportional category spending bars. Existing finance, health, goals, data/schema, references and manual workflows unchanged. 144 grouped model/source checks passed. Rollback backup/pre-visual-intelligence-11.10.4 at 397c7859915b3be3556f0a6a594c6dc940f93ebd. Browser review pending. Owner direction: future optional top question-mark contextual guidance, toggle on/off, no forced onboarding; deferred until visual refinement. No tutorial implemented.
