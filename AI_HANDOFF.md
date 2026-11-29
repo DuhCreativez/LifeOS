@@ -1,7 +1,7 @@
 # LifeOS — AI handoff / current project state
 
 **Last reconciled:** 2026-11-29. **Application release:** 11.10.3 (UI label: Build 11.10.3). **Schema:** 2. **Cache:** 11.10.3.
-**Application baseline commit:** 11.10.3 application release (see Git history).
+**Application baseline commit:** 0b5dbcd5df5e88ac44bbe3d7facb0750a11cd473
 **Deployment:** 11.10.3 status to verify.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
@@ -185,4 +185,7 @@ See [BUILD_11_ACCEPTANCE.md](BUILD_11_ACCEPTANCE.md). Next: owner chooses visual
 
 
 ## Guided Neon Simplicity — first browser-led refinement
-11.10.3 visual refinement pass (owner delegated design choices). Verified rollback branch backup/pre-visual-refinement-11.10.2 points to 4bee27f77d8087b78370dbbb6259f900e6a6b248. Command Center quick actions above smaller progress dial with actual daily income/session/project counts, prioritized daily instruments and quieter secondary cards. Compact pillar header/back navigation and tabs, optional allocation disclosure with recommendation auto-opening manual review (no automatic saving), desktop two-column entry form, exercise title/measurement hierarchy and faster nonessential surface animation. Existing 1.5-second welcome, theme, storage, data, ledger, generation and reference logic preserved. 128 model/source checks passed. Candidate browser review required before advancing main. No personal data exported by agent.
+11.10.3 visual refinement pass (owner delegated design choices). Verified rollback branch backup/pre-visual-refinement-11.10.2 points to 4bee27f77d8087b78370dbbb6259f900e6a6b248. Command Center quick actions above smaller progress dial with actual daily income/session/project counts, prioritized daily instruments and quieter secondary cards. Compact pillar header/back navigation and tabs, optional allocation disclosure with recommendation auto-opening manual review (no automatic saving), desktop two-column entry form, exercise title/measurement hierarchy and faster nonessential surface animation. Existing 1.5-second welcome, theme, storage, data, ledger, generation and reference logic preserved. 128 model/source checks passed. Candidate browser review passed; details below. No personal data exported by agent.
+
+
+11.10.3 candidate browser acceptance: exact candidate index.html 0b5dbcd5df5e88ac44bbe3d7facb0750a11cd473 served by Playwright route interception with unchanged production assets and service workers blocked in isolated Chrome contexts on authorized desktop. Five workflows passed: $150 income, $100 suggested allocations, $10 expense, diary, workout/reference and project creation. Recommendation opens disclosure and balances verified, 412px mobile plus 320px overflow checks and 1440px desktop two-column form inspected; no page exceptions. Screenshots inspected. No personal data accessed or changed. Actual deployed PWA update, installed Android, accessibility and exhaustive acceptance pending. Backup branch retained.
