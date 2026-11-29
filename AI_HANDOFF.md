@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.10.3 (UI label: Build 11.10.3). **Schema:** 2. **Cache:** 11.10.3.
-**Application baseline commit:** 0b5dbcd5df5e88ac44bbe3d7facb0750a11cd473
-**Deployment:** 11.10.3 status to verify.
+**Last reconciled:** 2026-11-29. **Application release:** 11.10.4 (UI label: Build 11.10.4). **Schema:** 2. **Cache:** 11.10.4.
+**Application baseline commit:** 11.10.4 application release (see Git history).
+**Deployment:** 11.10.4 status to verify.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -189,3 +189,6 @@ See [BUILD_11_ACCEPTANCE.md](BUILD_11_ACCEPTANCE.md). Next: owner chooses visual
 
 
 11.10.3 candidate browser acceptance: exact candidate index.html 0b5dbcd5df5e88ac44bbe3d7facb0750a11cd473 served by Playwright route interception with unchanged production assets and service workers blocked in isolated Chrome contexts on authorized desktop. Five workflows passed: $150 income, $100 suggested allocations, $10 expense, diary, workout/reference and project creation. Recommendation opens disclosure and balances verified, 412px mobile plus 320px overflow checks and 1440px desktop two-column form inspected; no page exceptions. Screenshots inspected. No personal data accessed or changed. Actual deployed PWA update, installed Android, accessibility and exhaustive acceptance pending. Backup branch retained.
+
+
+11.10.4 — Separate actual category spending from rolling cash reserves and funding targets. Budget cards display recorded spending across unallocated, own and other reserves, by daily/weekly funding period or calendar month for other schedules; financial overview adds spent totals beside reserved balances, and Budgets contains all-category monthly spending summary. Existing category names match by exact case-insensitive name until explicitly linked by stable category ID using budget editor; no category link means unavailable, not zero. General holding budget has no category-specific attribution; all-category summary includes purchases paid from it. Transfers/allocations excluded. Preserve ledger, actual funding source, bill logic, contributions, forecast and recommendation calculations. Add optional spendingCategory property, schema 2 and storage identity unchanged. 137 model/source checks passed. Backup branch backup/pre-spending-visibility-11.10.3 verified at bf5a896d55778247808c7940129f615391cc6a19. Candidate browser review pending.
