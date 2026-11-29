@@ -55,3 +55,8 @@ Read the latest 11.11.7 entry in LIFEOS_DESIGN_SYSTEM.md, AI_HANDOFF.md and ROAD
 ## Current input design checkpoint — 11.11.8
 
 Preserve the latest implemented four-level guided input hierarchy in LIFEOS_DESIGN_SYSTEM.md: primary inputs prominent, required details compact, supporting fields quiet, optional fields progressively disclosed. Current app release 11.11.8; prior visual rules remain in force.
+
+
+## Current phase transition — Build 12
+
+Owner approved the 11.11.8 visual baseline and is preparing a health assessment before starting Build 12. Read BUILD_12_HANDOFF.md first alongside the current AI_HANDOFF.md. No automatic Build 12 implementation or fixed health scope. Preserve existing visual standards and safety/data safeguards. Never commit private health or financial information; use synthetic data. This latest checkpoint supersedes stale next-build instructions in historical sections.

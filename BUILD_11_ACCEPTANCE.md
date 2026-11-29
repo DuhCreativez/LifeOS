@@ -11,3 +11,8 @@ Status: model/source integration complete; real browser and owner device checks 
 - Record response before/during/after; discard draft then confirm observation remains; save another session, follow up next day; check map source/side, no duplicate time, recent report exclusion, private report selection and notes off by default.
 - Test 360–430px portrait and desktop, native inputs, keyboard focus, tap targets, contrast, reduced motion, notifications in all pillars. Visual revisions only after owner review.
 - Do not mark device tests passed unless performed. Traditional movement/recovery eligibility and CSV video review are separate future work.
+
+
+## Latest baseline and acceptance status — 2026-11-29
+
+Superseding test version: 11.11.8, 5fb8ce90a5dcd8eb2ac2746439c1ef2b4deb07e8. Prior checklist remains useful against this baseline. 183 grouped model/source checks and six-theme isolated browser acceptance passed; 28 candidate screenshots reviewed and targeted four-width input checks passed without page exceptions. Public HTML and service-worker cache version 11.11.8 served HTTP 200. Owner expressed strong visual approval. This is not full installed-device acceptance; offline/update, exhaustive contrast/accessibility and the remaining unperformed manual checks remain pending. Do not repeat completed checks as if never performed, or mark untested workflows passed. See tests/build-11.11.8-smoke.cjs and tests/build-11.11.8-browser.py.
