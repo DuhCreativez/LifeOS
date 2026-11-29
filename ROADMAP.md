@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.10 (cache 11.10.0); device acceptance deferred.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.10.1 (cache 11.10.1); visual review underway.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -215,3 +215,6 @@ Owner instruction 2026-11-29: table YouTube verification and direct-link researc
 
 ## 11.10 checkpoint
 11.10 integration core: universal set metrics now feed body-map involvement (holds, rounds and side reps included), regional reports combine dated recovery, check-in and exercise-response observations with source labels and unknown ratings preserved, body profile links response history. Generated approval requires a main activity, ordered phases, objective/focus and matching budget; cardio-only mixed proposal receives a main phase; low-energy cap remains conservative. Timed routine targets enter timed logging when appropriate and appear in selected JSON/TXT/CSV reports; actual fields stay blank. Drafts visibly warn about current explicit restrictions and recent worsening/stopped responses without blocking ordinary logging. Response linkage checks instance and catalog IDs; deleted workout links identified without deleting observations. 120 grouped model/source checks passed; all 1,008 built-in reference panel renderers checked and 32 service-worker precache paths checked against Git tree (not actual offline browser test). Schema 2, storage keys, manifest identity, financial/diary/goals behavior, catalog, original branding, video CSV and reference data unchanged. 11.9 deployment confirmed success (run 46292957914). Owner deferred visual refinement and video verification. Actual browser/mobile click-through, installed offline/update, accessibility and full alert audit remain deferred; traditional/recovery generation still blocked pending eligibility; no medical clearance or auto load progression. Build 11 functional integration checkpoint, not full device acceptance.
+
+
+11.10.1 — Owner requested faster welcome-screen animation: progress-ring ignition duration reduced from 3000 ms to 2200 ms of visible animation time. Immediate tap-to-enter, reduced-motion preference, hidden-tab pause and existing exit transition remain unchanged. No data/schema or layout change. 123 model/source checks passed; live timing review pending. Prior 11.10 live Chrome review: five synthetic use cases passed, expanded references and desktop inspected, offline reload worked; Android and complete accessibility/financial acceptance pending.
