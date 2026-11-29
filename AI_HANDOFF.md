@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.11 (UI label: Build 11.11). **Schema:** 2. **Cache:** 11.11.0.
-**Application baseline commit:** 4bbfd0a3f01fb649e9d1d565f6829481c3c9f70f
-**Deployment:** 11.11 status to verify.
+**Last reconciled:** 2026-11-29. **Application release:** 11.11.1 (UI label: Build 11.11.1). **Schema:** 2. **Cache:** 11.11.1.
+**Application baseline commit:** 11.11.1 (see Git history).
+**Deployment:** 11.11.1 status to verify.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -201,3 +201,6 @@ Browser acceptance: exact candidate 31c70520caac04eef5177d42d8e7ca2c8860b4fc loa
 
 
 11.11 browser acceptance: exact candidate 4bbfd0a3f01fb649e9d1d565f6829481c3c9f70f routed into isolated Chrome on authorized desktop with production unchanged assets and service workers blocked. All six palette switches verified via computed identity color, emerald preference persisted after reload, synthetic ledger identical after all switches, $150 recorded income and $25 expense charts verified, category bars and budget summary verified, all pillar views navigated, no horizontal overflow at 412px and 320px and desktop 1440px viewport inspected, no JavaScript page exceptions. Screenshots inspected. Actual Android, deployed service worker update, motion timing and exhaustive contrast review pending; some legacy fixed accents intentionally retained. Private records not accessed. Tutorial remains deferred.
+
+
+11.11.1: owner approved visual intelligence; Exercise first in Health, Diary secondary (smaller tab, shorter intro, writing/history retained). Top Settings gear replaces Theme and opens centralized expandable Appearance, Targets & preferences, Motion, App access & updates, Data & backups. Removed duplicate Settings tabs; old Financial settings shortcuts route to central preferences, reserve preference moved there. Quick Log Exercise replaces dashboard Backup, directly opens new workout or resumes unchanged existing draft; manual logging remains optional and independent of generation gates. Backup still in Settings. Unified preferences form uses existing settings/storage and validation, no schema or calculation changes. 152 grouped model/source checks passed. Backup branch backup/pre-central-settings-11.11 at 33c23f28807474278ecc8019590f28b4d4941056. Browser review pending.
