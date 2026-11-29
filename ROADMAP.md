@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.4.1 (cache 11.4.1); Pages and device verification pending.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.4.2 (cache 11.4.2); Pages and device verification pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -169,3 +169,7 @@ Implemented first scoped 11.4 release: Start/Resume workout, My Routines, Exerci
 
 ## 11.4.1 — Dynamic exercise anatomy (2026-11-29)
 Implemented original offline front/back schematic SVG diagrams via exercise-anatomy.js in collapsible Body areas worked panel on exercise details. Bright cyan primary muscles, muted cyan secondary, pale dashed outlines for source-linked involved regions; textual legend, symmetric display and neutral fallback. Whole forms show reported involved regions only, not inferred individual muscle activation. Existing 17 muscle labels and 18 region labels recognized (general is explicitly nonspecific); 997/1,008 entries have a specific muscle or region highlight, 991 muscle-mapped, 109 region-mapped (overlap), 11 neutral, no unmapped built-in labels. All entries can render two views; mapping derives from existing catalog metadata and is NOT individually or clinically verified. Custom/unknown labels are safely reported without fabricated highlights. No body-profile, eligibility, catalog, ledger, local storage, or manifest changes. 37 grouped model checks passed (30 prior + 7 anatomy); browser/phone visual inspection and real offline install remain pending. Next 11.4.2 video reference panel, then 11.5 classification and reviewed encyclopedia/reference batches. Preserve 11.6 borderless neon divider design.
+
+
+## 11.4.2 — YouTube reference interface (2026-11-29)
+Added an optional collapsible Video demonstration panel after body maps, safe external YouTube links, canonical direct-link validation and reviewed-metadata rendering (synthetic fixtures only). All 1,008 built-ins currently have explicitly labeled search-only fallback; zero verified direct videos. Custom entries receive a URL-encoded search; no catalog match means no panel. No autoplay, iframe, API key, automatic network request, catalog changes, storage migration, generator or finance changes. 45 grouped stub-DOM/model checks passed, including the prior 37; browser/phone and installed/offline verification pending. 11.5 next: classification, advanced filters, reviewed encyclopedia fields and first verified video batch.

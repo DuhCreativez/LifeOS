@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.4.1 (UI label: Build 11.4.1). **Schema:** 2. **Cache:** 11.4.1.
-**Application baseline commit:** `2a61cf06c4c06b6439881a1716fb367475579f8c` (11.4.1 application release).
-**Deployment:** 11.4.1 Pages status at checkpoint: queued. [Exact release run](https://github.com/DuhCreativez/LifeOS/actions/runs/46233638564). Repository paths, cache, anatomy module, unchanged catalogs and manifest verified. Real browser and phone testing pending; native splash deferred.
+**Last reconciled:** 2026-11-29. **Application release:** 11.4.2 (UI label: Build 11.4.2). **Schema:** 2. **Cache:** 11.4.2.
+**Application baseline commit:** 11.4.2 application release (exact SHA to be recorded after commit).
+**Deployment:** 11.4.2 Pages verification pending. 11.4.1 exact release deployment succeeded; real browser and phone testing still pending. Native splash deferred.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -113,3 +113,7 @@ Every exercise should eventually include a source-reviewed original description,
 
 ## 11.4.1 — Dynamic exercise anatomy (2026-11-29)
 Implemented original offline front/back schematic SVG diagrams via exercise-anatomy.js in collapsible Body areas worked panel on exercise details. Bright cyan primary muscles, muted cyan secondary, pale dashed outlines for source-linked involved regions; textual legend, symmetric display and neutral fallback. Whole forms show reported involved regions only, not inferred individual muscle activation. Existing 17 muscle labels and 18 region labels recognized (general is explicitly nonspecific); 997/1,008 entries have a specific muscle or region highlight, 991 muscle-mapped, 109 region-mapped (overlap), 11 neutral, no unmapped built-in labels. All entries can render two views; mapping derives from existing catalog metadata and is NOT individually or clinically verified. Custom/unknown labels are safely reported without fabricated highlights. No body-profile, eligibility, catalog, ledger, local storage, or manifest changes. 37 grouped model checks passed (30 prior + 7 anatomy); browser/phone visual inspection and real offline install remain pending. Next 11.4.2 video reference panel, then 11.5 classification and reviewed encyclopedia/reference batches. Preserve 11.6 borderless neon divider design.
+
+
+## 11.4.2 — YouTube reference interface (2026-11-29)
+Added an optional collapsible Video demonstration panel after body maps, safe external YouTube links, canonical direct-link validation and reviewed-metadata rendering (synthetic fixtures only). All 1,008 built-ins currently have explicitly labeled search-only fallback; zero verified direct videos. Custom entries receive a URL-encoded search; no catalog match means no panel. No autoplay, iframe, API key, automatic network request, catalog changes, storage migration, generator or finance changes. 45 grouped stub-DOM/model checks passed, including the prior 37; browser/phone and installed/offline verification pending. 11.5 next: classification, advanced filters, reviewed encyclopedia fields and first verified video batch.

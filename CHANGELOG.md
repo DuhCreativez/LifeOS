@@ -1,6 +1,9 @@
 # LifeOS changelog
 
-Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.4.1 and cache 11.4.1.
+Application release history; documentation-only commits do not change the application version. Earlier details are preserved in ROADMAP.md and Git history. Latest release uses UI label Build 11.4.2 and cache 11.4.2.
+
+## 11.4.2 — 2026-11-29
+- Added an optional collapsible Video demonstration panel after body maps, safe external YouTube links, canonical direct-link validation and reviewed-metadata rendering (synthetic fixtures only). All 1,008 built-ins currently have explicitly labeled search-only fallback; zero verified direct videos. Custom entries receive a URL-encoded search; no catalog match means no panel. No autoplay, iframe, API key, automatic network request, catalog changes, storage migration, generator or finance changes. 45 grouped stub-DOM/model checks passed, including the prior 37; browser/phone and installed/offline verification pending. 11.5 next: classification, advanced filters, reviewed encyclopedia fields and first verified video batch.
 
 ## 11.4.1 — 2026-11-29
 - Add offline schematic exercise anatomy with two views, primary/secondary muscle fills and involved-region outlines. 997 entries highlight areas, 11 neutral; all built-in tags recognized. 37 model checks passed. Mapping is catalog-derived, not clinical review. Phone visual testing pending.
