@@ -1,6 +1,6 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.10.2 (cache 11.10.2); visual review underway.
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.10.3 (cache 11.10.3); visual review underway.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -221,3 +221,6 @@ Owner instruction 2026-11-29: table YouTube verification and direct-link researc
 
 
 11.10.2 — Owner requested 1.5-second welcome charge, dim light while charging and bright neon invitation at completion. Progress ring and glyph stay muted until ready; ready ring, glyph, Enter LifeOS label and System Ready use the existing daily neon accent. Short 180 ms glow transition, steady ready state (no repeated pulse or flash), reduced-motion preference, immediate tap-to-enter and existing exit behavior preserved. No other layout, data or schema change. 125 grouped model/source checks passed; live visual review pending.
+
+
+11.10.3 visual refinement pass (owner delegated design choices). Verified rollback branch backup/pre-visual-refinement-11.10.2 points to 4bee27f77d8087b78370dbbb6259f900e6a6b248. Command Center quick actions above smaller progress dial with actual daily income/session/project counts, prioritized daily instruments and quieter secondary cards. Compact pillar header/back navigation and tabs, optional allocation disclosure with recommendation auto-opening manual review (no automatic saving), desktop two-column entry form, exercise title/measurement hierarchy and faster nonessential surface animation. Existing 1.5-second welcome, theme, storage, data, ledger, generation and reference logic preserved. 128 model/source checks passed. Candidate browser review required before advancing main. No personal data exported by agent.

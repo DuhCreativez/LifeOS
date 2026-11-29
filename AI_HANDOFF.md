@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-29. **Application release:** 11.10.2 (UI label: Build 11.10.2). **Schema:** 2. **Cache:** 11.10.2.
-**Application baseline commit:** 11.10.2 application release (see Git history).
-**Deployment:** 11.10.2 status to verify.
+**Last reconciled:** 2026-11-29. **Application release:** 11.10.3 (UI label: Build 11.10.3). **Schema:** 2. **Cache:** 11.10.3.
+**Application baseline commit:** 11.10.3 application release (see Git history).
+**Deployment:** 11.10.3 status to verify.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -182,3 +182,7 @@ See [BUILD_11_ACCEPTANCE.md](BUILD_11_ACCEPTANCE.md). Next: owner chooses visual
 
 ## Welcome ready-state refinement
 11.10.2 — Owner requested 1.5-second welcome charge, dim light while charging and bright neon invitation at completion. Progress ring and glyph stay muted until ready; ready ring, glyph, Enter LifeOS label and System Ready use the existing daily neon accent. Short 180 ms glow transition, steady ready state (no repeated pulse or flash), reduced-motion preference, immediate tap-to-enter and existing exit behavior preserved. No other layout, data or schema change. 125 grouped model/source checks passed; live visual review pending.
+
+
+## Guided Neon Simplicity — first browser-led refinement
+11.10.3 visual refinement pass (owner delegated design choices). Verified rollback branch backup/pre-visual-refinement-11.10.2 points to 4bee27f77d8087b78370dbbb6259f900e6a6b248. Command Center quick actions above smaller progress dial with actual daily income/session/project counts, prioritized daily instruments and quieter secondary cards. Compact pillar header/back navigation and tabs, optional allocation disclosure with recommendation auto-opening manual review (no automatic saving), desktop two-column entry form, exercise title/measurement hierarchy and faster nonessential surface animation. Existing 1.5-second welcome, theme, storage, data, ledger, generation and reference logic preserved. 128 model/source checks passed. Candidate browser review required before advancing main. No personal data exported by agent.
