@@ -1,7 +1,9 @@
 # LifeOS — AI handoff / current project state
 
-**Last reconciled:** 2026-11-30. **Application release:** 11.11.10 (UI label: Build 11.11.10). **Schema:** 2. **Cache:** 11.11.10.
-**Application baseline commit:** 11.11.10 / 776a516b50536d269d9e0dad8db791f158327ffb; previous 11.11.9.1: a58df1cbdb21fc7d640f68b7a787129d173ce341; backup: backup-11.11.9.1-before-progressive-workouts.
+**Naming checkpoint (2026-11-30):** LifeOS — Life Organizing System. Branding-only patch 11.11.10.1 changes display text and cache revision; schema 2 and storage identity unchanged. Branding smoke and existing 11.11.10 regression suite passed; rendered Chrome checks at 320, 393, 412 and 1440 px confirmed welcome, header, settings wording and no horizontal overflow or page errors in the default theme. Prior application baseline and deployment evidence below refer to 11.11.10; new deployment not yet verified. No approved tagline. See [PRODUCT_POSITIONING.md](PRODUCT_POSITIONING.md).
+
+**Last reconciled:** 2026-11-30. **Application release:** 11.11.10.1 (UI label: Build 11.11.10.1). **Schema:** 2. **Cache:** 11.11.10.1.
+**Prior functional baseline commit:** 11.11.10 / 776a516b50536d269d9e0dad8db791f158327ffb; previous 11.11.9.1: a58df1cbdb21fc7d640f68b7a787129d173ce341; backup: backup-11.11.9.1-before-progressive-workouts.
 **Deployment:** 11.11.10 public HTML and service worker verified HTTP 200, Pages deployment run 46447175958 successful on 2026-11-30. Installed Android/offline acceptance pending.
 **Current visual checkpoint:** 11.11.10 progressive recording implemented and tested. Owner feedback welcome; Build 12 awaits owner health assessment.
 
@@ -13,7 +15,7 @@ Read AGENTS.md, this file, ROADMAP.md and CHANGELOG.md, then inspect current mai
 
 ## Product and architecture
 
-LifeOS is a personal, gamified operating system for tracking life, not a conventional game. Mobile-first, installable browser/PWA app, near-black retro-futurist cyberpunk instrumentation (dials, graphs, floating glass panels, tactile buttons). Works on desktop and mobile. No framework/build server required: the app's HTML, CSS and JavaScript are in index.html; exercises.js bundles the exercise catalog. GitHub Pages serves the root. The public repository holds code and nonpersonal assets only. No login, server-side personal database, automatic cloud sync, paid AI API or actual bank integration is implemented.
+LifeOS is a personal, gamified organizing system for tracking life, not a conventional game. Mobile-first, installable browser/PWA app, near-black retro-futurist cyberpunk instrumentation (dials, graphs, floating glass panels, tactile buttons). Works on desktop and mobile. No framework/build server required: the app's HTML, CSS and JavaScript are in index.html; exercises.js bundles the exercise catalog. GitHub Pages serves the root. The public repository holds code and nonpersonal assets only. No login, server-side personal database, automatic cloud sync, paid AI API or actual bank integration is implemented.
 
 | Area | Current capabilities |
 | --- | --- |

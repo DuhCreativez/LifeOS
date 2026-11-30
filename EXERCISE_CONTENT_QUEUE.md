@@ -1,5 +1,7 @@
 # Exercise encyclopedia — persistent content queue
 
+Project: LifeOS — Life Organizing System. Historical build references below retain their original meaning.
+
 Owner-approved 2026-11-29. Applies to every implementation stage while reference coverage remains incomplete. This is a work plan, not a claim of additional reviewed content.
 
 ## Baseline

@@ -1,4 +1,6 @@
 # Build 11 — Universal movement and adaptive exercise sessions
+
+Project: LifeOS — Life Organizing System. Historical build references below retain their original meaning.
 Status: owner-directed planning, 2026-11-28. 11.1 and 11.2 implemented; 11.3 onward pending. Owner explicitly wants Baduanjin, Tai Chi, diverse martial arts and body-based exercises in the catalog, filters and generated sessions, taking pain and physical issues into account. Owner approved the overall plan and explicitly required a simple, fast everyday weightlifting and routine workflow, with advanced functions available in separate sections. Detailed implementation and clinical review remain pending.
 
 ## Approved design principle — simple by default, powerful when needed

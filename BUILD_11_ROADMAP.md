@@ -1,4 +1,6 @@
 # Build 11 — Incremental release roadmap
+
+Project: LifeOS — Life Organizing System. Historical build references below retain their original meaning.
 Date: 2026-11-28. Overall feature direction and simple everyday workout UX approved by owner. Owner requested small incremental releases; the sequence below is the proposed implementation order. 11.1 through 11.3 implemented; remaining stages pending. Application baseline: 10.4.1, commit 7c2dc6a75fd91089139b90060a70fb3300886549. Detailed requirements and source/safety strategy: BUILD_11_PLAN.md.
 
 ## Progress

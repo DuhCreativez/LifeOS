@@ -1,6 +1,8 @@
 # LifeOS — Development Roadmap
 
-Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.11.10 (cache 11.11.10); progressive recording implemented and tested. Next major phase: Build 12 after owner health assessment; scope pending.
+**Official name:** LifeOS — Life Organizing System. Branding checkpoint 11.11.10.1 is display-text only. Tutorial and public positioning exploration: [PRODUCT_POSITIONING.md](PRODUCT_POSITIONING.md). No implementation schedule or tagline approved.
+
+Approved direction: November 28, 2026. Maintain this living document as the source of truth for upcoming builds. Current application release: Build 11.11.10.1 (cache 11.11.10.1); progressive recording implemented and tested. Next major phase: Build 12 after owner health assessment; scope pending.
 
 | Build | Status | Scope |
 | --- | --- | --- |
@@ -94,7 +96,7 @@ Approved direction: November 28, 2026. Maintain this living document as the sour
 - **Selected working palette:** Cybernetic — Crimson #FF1744, Ice Blue #45E8FF, Neon Violet #A500FF. Other palettes and individual favorites remain available for future uses.
 
 ### Consistent identity across module transitions
-- Maintain a recognizable LifeOS logo, wordmark, header layout, typography and overall design language across all modules. The operating system should feel unified while environments change color.
+- Maintain a recognizable LifeOS logo, wordmark, header layout, typography and overall design language across all modules. The organizing system should feel unified while environments change color.
 - Command Center button/bar should inherit the active module's accent color, glow and transition animation; preserve its size, location and behavior.
 - Explore a full-spectrum logo containing the three primary pillar colors in the neutral/home environment. On entering a module, illuminate or isolate its corresponding color while retaining the same logo silhouette and LifeOS lettering. Health sub-environments can use their established teal (Diary) and cyan/blue (Exercise) variants.
 - Build 10 implementation: use the approved circular three-blade artwork cropped from the selected image; adapt to raster app icons (192, 512 and maskable), full-spectrum on home/welcome and selectively illuminated variants in module headers. Preserve wordmark, positions and controls. Financial violet #A500FF, Health ice blue #45E8FF with calmer teal Diary, Goals crimson #FF1744. Color-coded dashboard rings and active navigation, Command Center inherits module accent. Near-black portal with decorative 9-second daily ring/glyph illumination; entry is available immediately after initialization, reduced motion skips animation. Body/profile/report and financial logic preserved. No custom font downloads; existing system typography with refined wordmark. Source image crop is palette-optimized for deployment. Phone and installed-icon refresh testing pending.

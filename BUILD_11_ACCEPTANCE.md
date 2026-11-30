@@ -1,5 +1,7 @@
 # Build 11.10 — Integration and device acceptance checklist
 
+Project: LifeOS — Life Organizing System. Historical build references below retain their original meaning.
+
 Status: model/source integration complete; real browser and owner device checks deferred. Never test using private health or financial records in a public repo. Use a separate browser profile and synthetic records. Preserve the installed app and export a backup before any restore.
 
 ## Manual browser/device acceptance (pending)

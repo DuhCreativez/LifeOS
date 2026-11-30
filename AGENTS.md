@@ -1,5 +1,7 @@
 # AGENTS.md — LifeOS contributor and AI instructions
 
+**Official name:** LifeOS — Life Organizing System (owner-approved 2026-11-30). Keep LifeOS as the short brand, existing logo and visual identity. No approved tagline; do not invent or add one. Preserve storage identifiers, PWA identity, user data, and historical release records. Product positioning and optional tutorial remain exploratory; see [PRODUCT_POSITIONING.md](PRODUCT_POSITIONING.md).
+
 These are project instructions for future coding agents and human contributors. Read AI_HANDOFF.md first for the latest state and ROADMAP.md for approved requirements; CHANGELOG.md records release history. Recheck actual source, current branch HEAD and recent commits before touching code. If a conflict exists, prioritize explicit current user instructions, current source for implementation facts, and latest recorded approved decisions for intent; explain unresolved differences rather than guessing.
 
 ## Continuity protocol

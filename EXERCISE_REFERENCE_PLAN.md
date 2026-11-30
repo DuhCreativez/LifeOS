@@ -1,4 +1,6 @@
 # Exercise reference system — implementation roadmap
+
+Project: LifeOS — Life Organizing System. Historical build references below retain their original meaning.
 Date: 2026-11-28. Owner approved per-exercise YouTube demonstrations and human body diagrams, followed by a tight implementation plan. Current application is 11.3 (1,008 built-ins, plus custom entries). This document plans work, not a released feature. Keep all original Build 11 milestones; reference work extends 11.4 and 11.5, with small data-only subpatches thereafter. No implementation in this checkpoint.
 
 ## 11.4 — Interface organization + reference experience

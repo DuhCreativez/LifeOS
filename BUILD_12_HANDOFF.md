@@ -1,5 +1,7 @@
 # LifeOS — Build 12 readiness handoff
 
+**Product identity:** LifeOS — Life Organizing System. Branding patch 11.11.10.1 does not change Build 12 scope or health logic.
+
 ## Build 11 closeout / Build 12 transition — 2026-11-29
 
 **Owner decision:** The owner has reviewed the 11.11.8 appearance and said it looks amazing. Treat the Build 11 visual refinement phase as owner-approved and closed for now, not as a claim that every feature has completed device acceptance. The owner will next work on a personal health assessment, including gathering and reviewing diagnostic information, before beginning Build 12. Build 12 is the next intended major development phase; detailed requirements and implementation order are not approved yet. Wait for the owner to bring the health assessment and request the next development step. Do not automatically start a new feature release.

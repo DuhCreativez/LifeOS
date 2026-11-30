@@ -1,5 +1,7 @@
 # LifeOS visual design system — Guided Neon Simplicity
 
+**Official product name:** LifeOS — Life Organizing System. Keep the established LifeOS wordmark, logo and cyberpunk identity; no unapproved tagline. Contextual help should explain practical benefits without prescribing a lifestyle. Tutorial design remains proposed, not released.
+
 Owner direction recorded 2026-11-29. Permanent product design standard; 11.6.2 is the first implementation pass. This is an approved direction and proposed implementation detail, not a claim of released code. The owner liked the 11.6.1 open-form appearance on their device and requested stronger differentiation, color, focus and responsive motion.
 
 ## Design intent
