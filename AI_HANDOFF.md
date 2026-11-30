@@ -1,8 +1,8 @@
 # LifeOS — AI handoff / current project state
 
 **Last reconciled:** 2026-11-30. **Application release:** 11.11.9.1 (UI label: Build 11.11.9.1). **Schema:** 2. **Cache:** 11.11.9.1.
-**Application baseline commit:** 11.11.9.1 release (see Git history); previous 11.11.9: 98f130e0b4ee760d64fcd0e90b7693c3ba9a01e0; 11.11.8 backup: backup-11.11.8-before-health-refinement.
-**Deployment:** 11.11.9 live confirmed; 11.11.9.1 publication verification follows release.
+**Application baseline commit:** 11.11.9.1 / a58df1cbdb21fc7d640f68b7a787129d173ce341; previous 11.11.9: 98f130e0b4ee760d64fcd0e90b7693c3ba9a01e0; 11.11.8 backup: backup-11.11.8-before-health-refinement.
+**Deployment:** 11.11.9.1 public HTML and service worker verified HTTP 200, Pages deployment run 46432791160 successful on 2026-11-30. Installed/offline acceptance pending.
 **Current visual checkpoint:** 11.11.9.1 rendered Health review complete; six themes and four widths tested. Build 12 awaits owner health assessment.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
@@ -284,3 +284,7 @@ Owner explicitly requested publishing the implemented Health refinement despite 
 ## 11.11.9.1 rendered acceptance checkpoint
 
 11.11.9.1 — Rendered Health review and compact mobile polish. Owner requested assistant visual verification, correction and live deployment. Stable 11.11.9 live HTML and service worker returned HTTP 200 with matching version on 2026-11-30. Exact deployed commit 98f130e0b4ee760d64fcd0e90b7693c3ba9a01e0 was rendered in isolated Chrome on authorized laptop with synthetic data and service workers blocked. Initial browser suite reached all screenshot captures but generator assertion failed because existing beginner preference opens customization by default and the test toggled it closed; corrected test to open only when closed. Reviewed actual 320px and 412px exercise cards, library search/filter states, Baduanjin card and active workout, six-theme cards and generator customization. Fixed broken narrow Demonstration word wrapping; widened secondary tile allocation and removed redundant secondary arrows and duplicate target metadata from card header; enlarged front/back anatomy previews (72px library, 59px active workout), clarified whole-form region label; maintained Body Areas as primary visual link, secondary demonstration and quieter reference dossier. Compact balanced 3-column practice chips (6 desktop), reduced library counts and search spacing, concise Advanced filters heading, larger filter values, closer entry/divider/action spacing, retained 44px actions and prominent metrics. Final 192 existing model/source checks passed; browser acceptance passed six themes, 320/393/412/1440px, quick filters, reference section navigation and return, draft preservation, generator customization, no horizontal overflow or page errors. Final screenshots reviewed on narrow and standard mobile, Baduanjin training and generator. No personal records, catalog, restrictions, generator logic, ledger or schema changes; 11.11.8 and 11.11.9 fallback commits remain available. Installed Android/offline and full accessibility acceptance still pending. Build 12 awaits owner health assessment.
+
+## Production verification — 2026-11-30
+
+GitHub Pages deployment run 46432791160 succeeded for application commit a58df1cbdb21fc7d640f68b7a787129d173ce341. Public HTML and service worker both returned HTTP 200 with 11.11.9.1. This verifies the deployed release, not installed Android or offline acceptance. Documentation-only checkpoint.
