@@ -3,7 +3,7 @@
 **Last reconciled:** 2026-11-30. **Application release:** 11.11.9.1 (UI label: Build 11.11.9.1). **Schema:** 2. **Cache:** 11.11.9.1.
 **Application baseline commit:** 11.11.9.1 / a58df1cbdb21fc7d640f68b7a787129d173ce341; previous 11.11.9: 98f130e0b4ee760d64fcd0e90b7693c3ba9a01e0; 11.11.8 backup: backup-11.11.8-before-health-refinement.
 **Deployment:** 11.11.9.1 public HTML and service worker verified HTTP 200, Pages deployment run 46432791160 successful on 2026-11-30. Installed/offline acceptance pending.
-**Current visual checkpoint:** 11.11.9.1 rendered Health review complete; six themes and four widths tested. Build 12 awaits owner health assessment.
+**Current visual checkpoint:** 11.11.9.1 rendered Health review complete; six themes and four widths tested. Pending next push: 11.11.10 Progressive Workout Recording; owner gathering feedback, no implementation until authorized. Build 12 awaits owner health assessment.
 
 Repository: https://github.com/DuhCreativez/LifeOS · Production: https://duhcreativez.github.io/LifeOS/
 
@@ -288,3 +288,22 @@ Owner explicitly requested publishing the implemented Health refinement despite 
 ## Production verification — 2026-11-30
 
 GitHub Pages deployment run 46432791160 succeeded for application commit a58df1cbdb21fc7d640f68b7a787129d173ce341. Public HTML and service worker both returned HTTP 200 with 11.11.9.1. This verifies the deployed release, not installed Android or offline acceptance. Documentation-only checkpoint.
+
+## Pending 11.11.10 — Progressive Workout Recording (owner feedback, 2026-11-30)
+
+Status: approved direction for the next push; **do not implement or release yet**. The owner wants to continue using 11.11.9.1 and gather further feedback before authorizing the next batch. Retain current application and cache 11.11.9.1, schema 2, existing data and prior backups. Build 12 health assessment remains a separate later phase.
+
+Problem observed during real workout use: fully expanded exercise editors stacked vertically obscure the boundaries between exercises and make sessions with multiple exercises difficult to navigate. Owner wants to retain all detailed measurements, sets, load, units, notes, anatomical/reference shortcuts and physical response features, but work on one exercise at a time. Owner also wants to explicitly commit each completed exercise to the day's record before moving on, with the ability to return and add more.
+
+Current code baseline: workoutDraft()/exSaveDraft()/save() persist working inputs in localStorage; finishWorkout() currently creates or updates the workout-v1 history record and clears the draft. The draft can survive normal reload/restart when local storage is intact, but there is no per-exercise history commit. Discarding the draft currently discards unsaved workout history. Inspect the actual current source and invariants before designing implementation.
+
+Approved workflow:
+- Show session summary, compact recorded exercise list, one active detailed exercise editor, compact pending/up-next list. Selecting another exercise never expands multiple full editors. Keep both manual exercise selection and planned routines usable.
+- Save exercise & continue: validate actual entries and durably commit that exercise into the existing day's session history; show recorded status only after persistence succeeds. Do not count empty/planned entries as completed. Advance to next pending exercise or allow choosing another. Do not require final session save for already committed exercise records.
+- Reopen a recorded exercise, restore its sets, metrics, units, notes and relevant observations; allow additional sets or corrections. Re-save updates the existing record using stable session/exercise instance identity, not duplicate workouts/sets, including when the same catalog exercise is intentionally added more than once.
+- Retain incremental draft autosave and recover both committed records and unfinished edits on restart if storage intact. Separate uncommitted work from committed history: switching/reopening should not erase drafts or alter committed values unintentionally. Finish session closes/reconciles it; no duplicate record or totals. Discard/cancel must clearly distinguish uncommitted edits from already recorded history; never silently remove committed data.
+- Preserve exercise reference navigation/back context, routine targets, existing logging modes/metrics and timed form/component overlap checks, response linking, history editing, personal progress, reports, exports/imports, storage failure handling, existing financial/health data and the approved visual system. No new medical or diagnosis logic.
+- On storage errors, never claim saved; retain recoverable input, offer retry/export and communicate actual durability. Local storage is not a guaranteed backup; no promise of recovery after site data deletion/device loss.
+- Before implementing, reconcile session date/name/note edits, record identity, partially saved sessions and existing editId/finishWorkout semantics against actual code. Specify migration/validation strategy if needed; preserve all legacy records. Test using isolated synthetic data: per-exercise history save, resume after reload or interrupted session, reopening/adding sets and correction without duplicates, multiple instances of same exercise, pending/empty/invalid records, storage failure and retry, date changes, discard/finish/edit behavior, routine and form overlap, physical response linking, progress/totals and backup round-trip. Inspect actual mobile layouts and verify deployment before marking release complete.
+
+This is a documentation-only checkpoint; no application code, schema, service worker, deployment or user records changed. Next implementation requires explicit owner instruction.
