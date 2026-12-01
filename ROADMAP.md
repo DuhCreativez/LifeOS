@@ -368,3 +368,20 @@ Proposed design for owner review:
 - Review a small prototype first (Command Center and one financial workflow), then extend to all pillars only after visual/usability feedback. Test persistent toggle, keyboard/screen reader focus, small screens, six themes, reduced motion, no overlap, and unchanged real data and existing workflows. Preserve schema, local storage identity, PWA identity and all approved design rules.
 
 Detailed tutorial content, default for new installations, demo mode and final visual approach are proposals; implementation and release remain pending owner review. Build 12 health assessment follows this interim phase. Notifications remain deferred.
+
+## Build 11.12 additions — Simple workouts and Goals task planner (2026-12-01)
+
+Owner requested two exercise experiences and a Goals task/reminder system while discussing the optional guided experience. Record both as requested product direction; exact UI, release subdivision and implementation order remain open. Keep pre-tutorial source backup and separate development branch; no changes to live code in this checkpoint.
+
+### Exercise: Simple Workout / Advanced Training
+- Provide an obvious choice: a simple fast recorder for exercise/workout name, reps, sets, weight where applicable, immediate explicit save and readable history; keep the existing sophisticated training experience available intact. Do not require catalog selection, advanced profile fields or a tutorial for simple logging.
+- Prefer a shared compatible workout record/history and stable identity, without duplicate counting or invented catalog/anatomy mappings for free-text entries. Reconcile current workout-v1 validation, custom exercise IDs, per-exercise commits, active drafts, units, edit/delete, progress and backup/restore semantics before implementation. Preserve all advanced tools, prior history and restrictions; do not discard an open advanced session when switching mode. Optional session name, preferred mode and timed/bodyweight entries are proposed UX details, not finalized.
+- Quick actions should offer or honor the preferred mode. Test minimal data entry, actual persistence and failure feedback, reload/history, repeated names, mode switching, legacy records and no double counting. Simple logging is not a clinical clearance or replacement for safety notices.
+
+### Goals: Tasks / personal planner
+- Add actionable to-dos, important dates and things to remember under Goals, distinct from reflective notes and long-term projects; retain existing notes, date-based welcome reminders and project records. Owner wants a calendar alternative with the LifeOS visual identity and better configurable reminders.
+- Proposed initial local-first scope: task title, optional date/time, priority, completion state, edit/delete, today/upcoming/overdue views, optional project link, and reminders surfaced in the app/Command Center. Explore calendar views, recurrence, snooze, rescheduling, quick capture, and notification actions as separately scoped features. Do not conflate marking a reminder read with completing a task.
+- Integrate with the previously deferred notification infrastructure when explicitly resumed. No reliable timed background delivery exists in current PWA; do not claim alerts when closed, or superiority to calendar apps, until actual device delivery is verified. No backend/vendor selected. Keep reminders opt-in and respect quiet hours, data privacy and user control. In-app tasks can be designed independently of push delivery.
+- Determine schema/migration, date/time-zone handling, recurrence identity, backup inclusion and data safety before implementation. Test with synthetic data only. No private tasks or health information in public GitHub.
+
+Tutorials should explain the simple and advanced options, how to create and complete a task, and the difference between in-app reminders and background notifications. No forced onboarding. These additions are recorded as planned work; no app, cache, schema, or personal data changed.
