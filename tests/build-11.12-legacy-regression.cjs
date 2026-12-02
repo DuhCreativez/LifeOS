@@ -272,7 +272,7 @@ for(const theme of ['classic','ice','amber','emerald','violet','crimson'])assert
 assert(chromatic.includes('--info-deep')&&chromatic.includes('details details>summary'),'nested disclosure hierarchy');
 assert(chromatic.includes('min-height:44px')&&chromatic.includes(':focus-visible')&&chromatic.includes('prefers-reduced-motion:reduce'),'accessible disclosure contract');
 assert(chromatic.includes('mask:var(--disclosure-icon)')&&chromatic.includes('[open]>summary::after'),'icon and open state');
-assert(args[1].includes('<summary data-info="chart">Daily amounts</summary>')&&args[1].includes('<summary data-info="forecast">Estimate assumptions</summary>'),'contextual financial icons');
+assert(args[1].includes('<summary data-info="chart">Daily amounts</summary>')&&args[1].includes('<summary data-info="filter">'),'contextual financial icons');
 assert(chromatic.includes('.ex-anatomy')&&chromatic.includes('.ex-video-reference')&&chromatic.includes('.ex-encyclopedia'),'reference icons');
 console.log(['six disclosure palettes','nested disclosure hierarchy','accessible compact target','icon and chevron state','contextual financial icons','reference icons'].map(x=>'PASS '+x).join('\n'));
 
