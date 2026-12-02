@@ -1,0 +1,25 @@
+const fs=require('node:fs'),a=require('node:assert/strict'),root={};
+for(const p of ['exercises.js','movements.js','exercise-anatomy.js','exercise-video.js','exercise-references.js'])Function('globalThis',fs.readFileSync(p,'utf8'))(root);
+const html=fs.readFileSync('index.html','utf8'),code=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]).filter(Boolean)[0],i=code.indexOf("document.addEventListener('submit',"),nodes={},doc={getElementById:id=>nodes[id]||(nodes[id]={}),querySelector:()=>null},win={addEventListener(){},scrollTo(){}},ls={getItem(){return null},setItem(){}};
+const n=Function('globalThis','document','window','localStorage',code.slice(0,i)+"\nreturn {state,day,aiPrompt,routineAiPrompt,customAiPrompt,aiParse,aiPreview,aiCommit,aiParseObject,aiFind,importRoutine,customAiMetadata,exerciseCatalog,validate,upgrade,aiExample,customExerciseEditor};")(root,doc,win,ls);
+let count=0;function check(name,fn){fn();console.log('PASS '+name);count++}
+const s=n.state,example=n.aiExample(),raw=JSON.stringify(example),fence='\x60\x60\x60';
+check('raw JSON',()=>a.equal(n.aiParse(raw).length,5));
+check('BOM invisible wrappers and fenced JSON',()=>a.equal(n.aiParse('\uFEFF\u200B '+fence+'json\r\n'+raw+'\r\n'+fence+'\u2060').length,5));
+check('unlabeled fence',()=>a.equal(n.aiParse(fence+'\n'+raw+'\n'+fence).length,5));
+check('reject surrounding prose',()=>a.throws(()=>n.aiParse('Here you go: '+raw),/JSON syntax error/));
+check('reject two objects',()=>a.throws(()=>n.aiParse(raw+raw),/JSON syntax error/));
+check('specific syntax errors',()=>a.throws(()=>n.aiParse('{"format":}'),/JSON syntax error:/));
+check('wrong format and empty record list',()=>{a.throws(()=>n.aiParse('{"format":"lifeos-health-report-v1"}'),/Unsupported import format/);a.throws(()=>n.aiParse('{"format":"lifeos-health-import-v1","records":[]}'),/Records must contain/)});
+check('all five example types validate',()=>a.deepEqual(n.aiPreview(raw,s).map(r=>r.status),Array(5).fill('ready')));
+check('review does not change database',()=>{let old=JSON.stringify(s);n.aiPreview(raw,s);a.equal(JSON.stringify(s),old)});
+check('17 synthetic mixed health records',()=>{let x={format:'lifeos-health-import-v1',records:Array.from({length:17},(_,i)=>({kind:'observation',date:n.day(),region:'general',note:'Synthetic '+i}))};let rows=n.aiPreview(JSON.stringify(x),s);a.equal(rows.filter(r=>r.status==='ready').length,17);let next=JSON.parse(JSON.stringify(s));a.equal(n.aiCommit(next,rows).added,17);a.equal(n.aiPreview(JSON.stringify(x),next).filter(r=>r.status==='duplicate').length,17);n.validate(n.upgrade(JSON.parse(JSON.stringify(next))))});
+check('invalid record remains individually visible',()=>{let x={...example,records:[example.records[2],{kind:'measurement',date:n.day(),weightUnit:'lb',lengthUnit:'in',values:{weight:-1}}]};a.deepEqual(n.aiPreview(JSON.stringify(x),s).map(r=>r.status),['ready','error'])});
+check('routine parser shares formatting and validates exact names',()=>{let r={format:'lifeos-routine-v1',name:'Plan',items:[{name:'Machine Assisted Pull-Up',sets:3,reps:5}]};a.equal(n.importRoutine(fence+'json\n'+JSON.stringify(r)+'\n'+fence,n.exerciseCatalog()).items.length,1)});
+check('all copy prompts demand JSON only',()=>{for(let p of [n.aiPrompt(),n.routineAiPrompt(),n.customAiPrompt('Chest-Supported Dumbbell Row')])a.match(p,/Return exactly ONE valid raw JSON object.*No Markdown fences/);});
+let meta={format:'lifeos-exercise-metadata-v1',name:'Chest-Supported Dumbbell Row',category:'strength',equipment:'Dumbbells and bench',primary:['lats','middle back'],secondary:['biceps']};
+check('metadata is allowlisted and does not mutate data',()=>{let old=JSON.stringify(s);a.deepEqual(n.customAiMetadata(JSON.stringify(meta),meta.name).primary,['lats','middle back']);a.equal(JSON.stringify(s),old)});
+check('metadata refuses wrong name, overlap, invalid muscle',()=>{a.throws(()=>n.customAiMetadata(JSON.stringify(meta),'Squat'),/name does not match/);a.throws(()=>n.customAiMetadata(JSON.stringify({...meta,secondary:['lats']}),meta.name),/overlap/);a.throws(()=>n.customAiMetadata(JSON.stringify({...meta,primary:['magic']}),meta.name),/Invalid primary/)});
+check('unknown exercise not substituted',()=>a.throws(()=>n.aiFind({name:'Totally imaginary exercise'},n.exerciseCatalog()),/Unknown or ambiguous/));
+check('editor has optional copy/apply controls',()=>a.match(n.customExerciseEditor(null,meta.name),/data-customai="copy"/));
+console.log(count+' checks passed');
