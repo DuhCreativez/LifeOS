@@ -1,0 +1,63 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+from urllib.parse import urlparse,unquote
+import json
+root=Path.cwd()
+with sync_playwright() as p:
+ b=p.chromium.launch(channel='chrome',headless=True)
+ c=b.new_context(viewport={'width':393,'height':852},service_workers='block')
+ page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('dialog',lambda d:d.accept())
+ def route(r):
+  u=urlparse(r.request.url);f=root/(unquote(u.path).lstrip('/') or 'index.html')
+  if u.hostname=='lifeos-test.local' and f.is_file():r.fulfill(path=str(f))
+  else:r.abort()
+ page.route('**/*',route);page.goto('https://lifeos-test.local/')
+ page.wait_for_function("typeof accountCorrection==='function'")
+ page.locator('#portal-enter').click()
+ page.evaluate("""()=>{addNamed(state,'accounts','Chime');let a=state.accounts.at(-1),b=state.accounts[0],budget=state.budgets[0];entry(state,{type:'opening',account:a.id,amount:10000,alloc:{[budget.id]:7000}});entry(state,{type:'income',account:b.id,source:state.sources[0].id,amount:2000,alloc:{}});validate(state);save();goto('financial','Accounts')}""")
+ id=page.evaluate("state.accounts.at(-1).id");budget=page.evaluate("state.budgets[0].id")
+ old=page.evaluate("JSON.stringify(state.ledger)")
+ page.locator('[data-adjustaccount="'+id+'"]').click()
+ f=page.locator('form[data-form=accountCorrection]')
+ f.locator('[name=actualBalance]').fill('0')
+ assert page.locator('#correction-reserves').is_visible()
+ assert 'Release $50.00' in page.locator('#correction-preview').inner_text()
+ f.locator('[name=release_'+budget+']').fill('40')
+ f.locator('[type=submit]').click()
+ assert page.evaluate("JSON.stringify(state.ledger)")==old
+ f.locator('[name=release_'+budget+']').fill('50')
+ f.locator('[name=note]').fill('Incorrect opening balance')
+ f.locator('[type=submit]').click()
+ assert page.evaluate("totals().a[state.accounts.at(-1).id]===0 && totals().cash===2000&&totals().free===0&&totals().b[state.budgets[0].id]===2000&&totals().inc===2000&&totals().exp===0")
+ assert page.evaluate("JSON.stringify(state.ledger.slice(0,-1))")==old
+ assert page.evaluate("state.ledger.at(-1).type==='accountAdjustment'&&state.ledger.at(-1).amount===10000")
+ page.evaluate("goto('financial','History')")
+ page.locator('[data-historytype=accountAdjustment]').click()
+ assert 'Balance correction' in page.locator('#history-results').inner_text()
+ assert '−$100.00' in page.locator('#history-results').inner_text()
+ assert 'Released reserves' in page.locator('#history-results').inner_text()
+ page.evaluate("goto('financial','Accounts')")
+ page.locator('[data-adjustaccount="'+id+'"]').click()
+ f=page.locator('form[data-form=accountCorrection]')
+ f.locator('[name=actualBalance]').fill('25')
+ assert not page.locator('#correction-reserves').is_visible()
+ f.locator('[type=submit]').click()
+ assert page.evaluate("totals().a[state.accounts.at(-1).id]===2500&&totals().free===2500&&totals().inc===2000&&totals().exp===0")
+ page.evaluate("goto('financial','History')")
+ page.locator('[data-action=undo]').click()
+ assert page.evaluate("totals().a[state.accounts.at(-1).id]===0")
+ page.evaluate("goto('financial','Accounts')")
+ page.locator('[data-archivenamed=accounts][data-id="'+id+'"]').click()
+ assert page.evaluate("state.accounts.at(-1).archived===true")
+ raw=page.evaluate("localStorage.getItem(KEY)")
+ page.reload();page.wait_for_function("typeof accountCorrection==='function' && storageOK")
+ assert page.evaluate("localStorage.getItem(KEY)")==raw
+ assert page.evaluate("totals().cash===2000")
+ assert page.evaluate("hpAccountBalance(state,state.accounts.at(-1).id)===0")
+ if page.locator('#portal-enter').is_visible():page.locator('#portal-enter').click()
+ page.evaluate("goto('financial','History')")
+ page.locator('[data-action=undo]').click()
+ assert page.evaluate("localStorage.getItem(KEY)")==raw
+ assert not errors,errors
+ print('PASS missing $100 correction, exact user-selected reserve release, preserve prior ledger, neutral income/expense, history, positive correction, undo, archive/reload, archived-undo guard',flush=True)
+ b.close()
