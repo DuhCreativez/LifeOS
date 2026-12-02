@@ -1073,6 +1073,13 @@ body[data-pillar] :is(#detail,#budget-editor,#pwa-dialog) .live-form .input-grou
 #detail #receipt-breakdown{grid-column:1/-1;overflow-wrap:anywhere}
 @media(max-width:350px){#detail .inline-section-action{gap:6px}#detail .inline-section-action>button{font-size:11px;padding-inline:7px}#detail .inline-section-action>.input-group{font-size:10px;letter-spacing:.02em}}
 @media(forced-colors:active){body[data-pillar] :is(#detail,#budget-editor,#pwa-dialog) :is(.native-section>h3,.native-group-title,.ex-page>h3,.ex-kicker,.input-group)::before,#home .section-head>h2::before,#pwa-dialog .settings-section>summary>span::before{background:CanvasText;box-shadow:none}}
+
+/* Match full title width even on older form-specific rules. */
+body[data-pillar] :is(#detail,#budget-editor,#pwa-dialog) .live-form .input-group::before{left:0;right:0;top:0;height:3px;background:var(--section-neon);filter:none;box-shadow:0 0 6px var(--section-ink),0 0 12px color-mix(in srgb,var(--section-ink) 50%,transparent)}
+body[data-pillar] #detail .live-form .inline-section-action>.input-group{font-size:11px;letter-spacing:.035em;white-space:nowrap;max-width:none;flex:0 1 auto}
+body[data-pillar] #detail .live-form .inline-section-action>button{min-width:0;max-width:none;flex:0 0 auto}
+@media(max-width:350px){body[data-pillar] #detail .live-form .inline-section-action>.input-group{font-size:9.5px;letter-spacing:0;white-space:nowrap}body[data-pillar] #detail .live-form .inline-section-action>button{font-size:10.5px;padding-inline:7px}}
+@media(forced-colors:active){body[data-pillar] :is(#detail,#budget-editor,#pwa-dialog) .live-form .input-group::before{background:CanvasText;box-shadow:none}}
 </style></head><body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
 <symbol id="i-home" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
