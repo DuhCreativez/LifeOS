@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "LifeOS — Life Organizing System",
-  "short_name": "LifeOS",
+  "name": "LifeOS Demo — Life Organizing System",
+  "short_name": "LifeOS Demo",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
