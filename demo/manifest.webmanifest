@@ -1,0 +1,42 @@
+{
+  "id": "./",
+  "name": "LifeOS Demo — Life Organizing System",
+  "short_name": "LifeOS Demo",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#030306",
+  "theme_color": "#030306",
+  "icons": [
+    {
+      "src": "lifeos-launch-192-v1121.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "lifeos-launch-512-v1121.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "lifeos-launch-1024-v1121.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "lifeos-launch-maskable-512-v1121.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "lifeos-launch-maskable-1024-v1121.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
