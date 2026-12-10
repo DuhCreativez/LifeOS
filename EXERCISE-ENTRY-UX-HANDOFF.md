@@ -1,0 +1,8 @@
+# Active exercise attention and recording — owner feedback 2026-12-10
+Next release backlog; no production implementation requested in this checkpoint.
+- Keep one active exercise and current set in focus. Repeat the exercise name at the recording point (including next/previous set context), not just in the page header.
+- Give weight, repetitions, assistance, duration and distance distinct visual spaces, persistent labels, consistent color accents and explicit units; never rely on color alone. Make weight vs reps immediately distinguishable, with good contrast, generous spacing, touch targets and stable field order. Assistance must not masquerade as load.
+- Show previous actual set and previous-session history/suggestion without replacing entered values. Confirm exactly what was recorded, then advance the set; provide easy edit/undo and preserve the draft.
+- Optional nonblocking review if values look swapped; never automatically reverse or discard plausible entries. Allow unusual legitimate training. Keep compact single-active-card layout and avoid duplicated competing controls.
+- Acceptance: test one-handed mobile operation, narrow viewport, fatigue/fast entry, large text, high contrast and screen reader labels; verify weight/reps cannot visually blend, labels remain visible during keyboard entry, and correct set/exercise identity persists through save/edit/return. Preserve all existing data and functionality.
+AI handoff: read this before next exercise UI push; combine with existing progression feedback. No personal workout data included. Owner explicitly reaffirmed visual focus, repeated clear identity and individual input spaces.
